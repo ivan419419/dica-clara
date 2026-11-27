@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ha-a",
+    "category": "Português para concursos",
+    "title": "Há dois anos ou a dois anos?",
+    "card_title": "HÁ ou A?",
+    "card_body": "HÁ = tempo passado\nEstudo há dois meses.\nA = tempo futuro\nA prova será daqui a dois meses.",
+    "caption": "HÁ ou A? Use “há” para indicar tempo decorrido: estudo há dois meses (faz dois meses). Use “a” para falar de um momento futuro: a prova será daqui a dois meses. Guarde essa diferença para a próxima questão de Português.",
+    "facts": "O manual oficial consultado ensina que há, do verbo haver, indica tempo passado e pode ser substituído por faz; a é preposição quando indica tempo futuro.",
+    "source_title": "Manual de Redação Oficial do Poder Executivo do Rio Grande do Sul (2024)",
+    "source_url": "https://apers.rs.gov.br/upload/arquivos/202401/26090139-2024-manual-de-redacao-oficial-do-poder-executivo-do-rs-176p.pdf"
+  },
+  {
+    "id": "virgula-adjunto",
+    "category": "Português para concursos",
+    "title": "Vírgula com adjunto adverbial deslocado",
+    "card_title": "VÍRGULA: ATENÇÃO AO TAMANHO",
+    "card_body": "Adjunto deslocado\nAté 3 palavras: vírgula opcional.\nMais de 3 palavras: use vírgula.",
+    "caption": "Na orientação do Manual de Comunicação do Senado, a vírgula depois de adjunto adverbial deslocado é opcional quando o trecho tem até três palavras. Se tiver mais de três, use a vírgula. Ex.: “Hoje (,) revisarei” / “Durante toda a manhã, revisarei”. Confira a regra e os exemplos na fonte.",
+    "facts": "O manual do Senado diz que a vírgula é opcional depois de adjunto adverbial deslocado com até três palavras e deve ser usada para adjunto deslocado longo, com mais de três palavras.",
+    "source_title": "Senado Federal — Manual de Comunicação: adjunto adverbial deslocado",
+    "source_url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/adjunto-adverbial-deslocado"
+  },
+  {
+    "id": "haver-fazer",
+    "category": "Português para concursos",
+    "title": "Haver e fazer indicando tempo: ficam no singular",
+    "card_title": "HAVIA ou HAVIAM?",
+    "card_body": "Haver = existir: fica no singular.\nHavia muitos candidatos.\nFazer indicando tempo também:\nFaz dois meses.",
+    "caption": "Quando “haver” tem sentido de existir, fica na terceira pessoa do singular: “Havia muitos candidatos”. “Fazer”, indicando tempo decorrido, também fica no singular: “Faz dois meses que estudo”. Regra e exemplos no Manual de Redação Oficial do Poder Executivo do RS.",
+    "facts": "O manual consultado afirma que haver no sentido de existir e fazer indicando tempo passado são verbos impessoais e ficam na terceira pessoa do singular.",
+    "source_title": "Manual de Redação Oficial do Poder Executivo do Rio Grande do Sul (2024)",
+    "source_url": "https://apers.rs.gov.br/upload/arquivos/202401/26090139-2024-manual-de-redacao-oficial-do-poder-executivo-do-rs-176p.pdf"
+  },
+  {
+    "id": "verbo-complemento",
+    "category": "Português para concursos",
+    "title": "Não separe verbo e complemento por vírgula",
+    "card_title": "VÍRGULA: NÃO SEPARE",
+    "card_body": "Não use vírgula entre\no verbo e seu complemento.\nA candidata revisou o edital.",
+    "caption": "A vírgula não deve separar o verbo de seus complementos. Escreva: “A candidata revisou o edital”, sem vírgula entre “revisou” e “o edital”. Confira o exemplo no Manual de Redação Oficial do Poder Executivo do RS.",
+    "facts": "O manual consultado exemplifica como incorreta a vírgula entre o verbo ler e seu complemento e explica que não se separa verbo de complemento.",
+    "source_title": "Manual de Redação Oficial do Poder Executivo do Rio Grande do Sul (2024)",
+    "source_url": "https://apers.rs.gov.br/upload/arquivos/202401/26090139-2024-manual-de-redacao-oficial-do-poder-executivo-do-rs-176p.pdf"
+  },
+  {
+    "id": "pronome-quem",
+    "category": "Português para concursos",
+    "title": "Concordância verbal com o pronome “quem”",
+    "card_title": "QUEM: FIQUE DE OLHO",
+    "card_body": "Com “quem” como sujeito,\no verbo fica na 3ª pessoa\ndo singular.\nFui eu quem pagou.",
+    "caption": "Na construção “Fui eu quem pagou”, o verbo fica na terceira pessoa do singular porque o sujeito da oração é o pronome relativo “quem”. Esse é o exemplo apresentado no Manual de Redação Oficial do Poder Executivo do RS.",
+    "facts": "O manual consultado diz que, quando quem é o sujeito, o verbo fica na terceira pessoa do singular.",
+    "source_title": "Manual de Redação Oficial do Poder Executivo do Rio Grande do Sul (2024)",
+    "source_url": "https://apers.rs.gov.br/upload/arquivos/202401/26090139-2024-manual-de-redacao-oficial-do-poder-executivo-do-rs-176p.pdf"
+  },
+  {
+    "id": "menos-invariavel",
+    "category": "Português para concursos",
+    "title": "“Menos” ou “menas”?",
+    "card_title": "MENOS NÃO VARIA",
+    "card_body": "A forma-padrão é MENOS.\nMenos dúvidas.\nMenos questões.\n“Menas” não é a forma-padrão.",
+    "caption": "“Menos” é invariável: vale para masculino e feminino, singular e plural. Ex.: menos dúvidas, menos questões. A forma “menas” não é indicada na norma-padrão. Fonte consultada: O Bom Português, do Curso Objetivo.",
+    "facts": "A referência consultada explica que menos é invariável e trata menas como forma não padrão.",
+    "source_title": "Curso Objetivo — O bom português: “Temos menas razões ou menos razões?”",
+    "source_url": "https://www.curso-objetivo.br/vestibular/bom-portugues/temos-menas-razoes-ou-menos-razoes-de-estar-felizes.aspx"
+  }
+]
