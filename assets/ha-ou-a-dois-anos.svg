@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title description">
+  <title id="title">HÁ ou A?</title>
+  <desc id="description">HÁ indica tempo passado: Estudo há dois meses. A indica tempo futuro: A prova será daqui a dois meses.</desc>
+  <rect width="1080" height="1080" fill="#0F1E38"/>
+  <rect x="50" y="50" width="980" height="980" rx="24" fill="#FBF7EC"/>
+  <rect x="82" y="82" width="916" height="916" rx="12" fill="none" stroke="#C99A3B" stroke-width="3"/>
+  <text x="90" y="150" class="label">DICA CLARA · PORTUGUÊS PARA CONCURSOS</text>
+  <line x1="90" y1="190" x2="990" y2="190" stroke="#C99A3B" stroke-width="3"/>
+  <text x="90" y="325" class="title">HÁ ou A?</text>
+  <text x="90" y="485" class="body">HÁ = tempo passado</text>
+  <text x="90" y="553" class="body">Estudo há dois meses.</text>
+  <text x="90" y="621" class="body">A = tempo futuro</text>
+  <text x="90" y="689" class="body">A prova será daqui a dois meses.</text>
+  <line x1="90" y1="840" x2="990" y2="840" stroke="#D7CFBD" stroke-width="2"/>
+  <text x="90" y="890" class="source">Fonte: Manual de Redação Oficial do Poder Executivo do Rio Grande do Sul (2024)</text>
+  <text x="90" y="946" class="meta">DICA DE PORTUGUÊS · CONCURSOS</text>
+  <style>
+    .label,.source,.meta{font-family:Arial,sans-serif;letter-spacing:2px;}
+    .label{font-size:22px;font-weight:700;fill:#8A6A22;}
+    .title{font-family:Georgia,serif;font-size:58px;font-weight:700;fill:#0F1E38;}
+    .body{font-family:Arial,sans-serif;font-size:38px;fill:#20201C;}
+    .source{font-size:18px;fill:#6B6A63;letter-spacing:0;}
+    .meta{font-size:15px;font-weight:700;fill:#8A6A22;}
+  </style>
+</svg>
