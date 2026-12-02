@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-02",
+  "items": [
+    {
+      "id": "dominio-existente-ha-ou-a",
+      "topic": "Há para tempo decorrido e a para tempo futuro",
+      "url": "https://dicaclara.com.br/ha-ou-a-dois-anos.html",
+      "status": "já existente no domínio; data não identificada no artigo",
+      "duplicate_keys": [
+        "há dois anos",
+        "a dois anos",
+        "tempo decorrido",
+        "tempo futuro"
+      ]
+    },
+    {
+      "id": "dominio-existente-quatro-porques",
+      "topic": "As quatro formas dos porquês",
+      "url": "https://dicaclara.com.br/quatro-porques.html",
+      "status": "já existente no domínio; data não identificada no artigo",
+      "duplicate_keys": [
+        "por que",
+        "por quê",
+        "porque",
+        "porquê"
+      ]
+    },
+    {
+      "id": "dominio-existente-adverbios",
+      "topic": "Menos, meio, bastante e vírgula",
+      "url": "https://dicaclara.com.br/adverbios-concursos.html",
+      "published_or_updated_on": "2026-11-25",
+      "duplicate_keys": [
+        "menos ou menas",
+        "meio ou meia",
+        "bastante ou bastantes",
+        "vírgula"
+      ]
+    },
+    {
+      "id": "dominio-existente-estudo",
+      "topic": "Rotina de estudo e revisão para concursos",
+      "url": "https://dicaclara.com.br/estudo-concursos.html",
+      "status": "já existente no domínio; data não identificada no artigo",
+      "duplicate_keys": [
+        "rotina de estudo",
+        "revisão para concursos",
+        "estudo ativo"
+      ]
+    },
+    {
+      "id": "portugues-haver-existir-2026-12-02-19h",
+      "topic": "Concordância: haver no sentido de existir e o verbo existir",
+      "published_or_updated_on": "2026-12-02",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal"
+      ],
+      "duplicate_keys": [
+        "haver ou existir",
+        "concordância verbal de haver",
+        "havia ou haviam",
+        "há várias questões",
+        "existem várias questões"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "visible_updated_at": "2026-12-02T19:02:00-03:00",
+        "consulted_at": "2026-12-02T19:02:00-03:00",
+        "selection": null,
+        "reason": "Nenhum tema das tendências observadas foi usado: não havia ligação natural suficiente com a pauta de concordância. Dica escolhida pelo planejamento editorial, sem atribuição ao Google Trends.",
+        "educational_link": null
+      },
+      "url": "https://dicaclara.com.br/haver-ou-existir-concordancia.html"
+    }
+  ]
+}
