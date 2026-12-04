@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -73,6 +73,54 @@
         "educational_link": null
       },
       "url": "https://dicaclara.com.br/haver-ou-existir-concordancia.html"
+    },
+    {
+      "id": "portugues-senao-se-nao-2026-12-04-08h",
+      "topic": "Senão e se não: condição negativa, alternativa e outros sentidos",
+      "published_or_updated_on": "2026-12-04",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/senao-ou-se-nao.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/se-nao-senao",
+        "https://brasilescola.uol.com.br/gramatica/senao-ou-se-nao.htm"
+      ],
+      "duplicate_keys": [
+        "senão ou se não",
+        "se não ou senão",
+        "senão do contrário",
+        "se não caso não"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-04T08:06:00-03:00",
+        "consulted_at": "2026-12-04T08:06:41-03:00",
+        "selection": null,
+        "reason": "Nenhuma das tendências observadas foi utilizada: não havia ligação natural com esta pauta linguística; escolha do planejamento editorial.",
+        "educational_link": null
+      }
+    },
+    {
+      "id": "pge-go-estagio-direito-lista-provisoria-2026-12-04",
+      "topic": "PGE-GO estágio Direito: publicação da lista provisória em 02/12 e recursos de 03 a 04/12",
+      "published_or_updated_on": "2026-12-04",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/pge-go-estagio-direito-resultado-provisorio.html",
+      "official_announcement_date": "2026-12-02",
+      "source_urls": [
+        "https://goias.gov.br/procuradoria/publicada-relacao-provisoria-de-inscricoes-deferidas-e-indeferidas-do-17o-processo-seletivo-para-estagio-em-direito-da-pge-go/",
+        "https://moodle.procuradoria.go.gov.br/",
+        "https://goias.gov.br/procuradoria/wp-content/uploads/sites/41/2026/11/Edital_Graduacao_13.11.2026_revisado_1_.pdf",
+        "https://goias.gov.br/procuradoria/wp-content/uploads/sites/41/2026/12/Edital-2-Divulgacao-da-relacao-dos-candidos-do-XVII-Processo-Seletivo-de-estagiarios-de-Graduacao.pdf"
+      ],
+      "duplicate_keys": [
+        "PGE-GO estágio Direito",
+        "XVII seleção estágio graduação",
+        "relação provisória inscrições 02/12",
+        "recurso indeferimento 03 e 04/12"
+      ],
+      "editorial_note": "Atualização útil e não duplicada: fonte oficial publicada em 02/12 após a previsão anterior; o prazo de recurso permanece em curso em 04/12. Não se afirma que a nota oficial seja de 04/12; horário de encerramento não foi confirmado."
     }
   ]
 }
