@@ -121,6 +121,33 @@
         "recurso indeferimento 03 e 04/12"
       ],
       "editorial_note": "Atualização útil e não duplicada: fonte oficial publicada em 02/12 após a previsão anterior; o prazo de recurso permanece em curso em 04/12. Não se afirma que a nota oficial seja de 04/12; horário de encerramento não foi confirmado."
+    },
+    {
+      "id": "portugues-a-principio-em-principio-2026-12-04-19h",
+      "topic": "A princípio (inicialmente) e em princípio (em tese)",
+      "published_or_updated_on": "2026-12-04",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/a-principio-ou-em-principio.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/a-principio-em-principio",
+        "https://www.trt4.jus.br/portais/trt4/modulos/noticias/663985"
+      ],
+      "duplicate_keys": [
+        "a princípio",
+        "em princípio",
+        "a princípio ou em princípio",
+        "inicialmente ou em tese"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-04T19:05:00-03:00",
+        "consulted_at": "2026-12-04T19:05:31-03:00",
+        "selection": null,
+        "reason": "Nenhuma tendência observada foi usada como inspiração para esta pauta: não havia relação natural com a distinção linguística escolhida no planejamento editorial.",
+        "educational_link": null
+      }
     }
   ]
 }
