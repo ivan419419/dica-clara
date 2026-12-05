@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -146,6 +146,33 @@
         "consulted_at": "2026-12-04T19:05:31-03:00",
         "selection": null,
         "reason": "Nenhuma tendência observada foi usada como inspiração para esta pauta: não havia relação natural com a distinção linguística escolhida no planejamento editorial.",
+        "educational_link": null
+      }
+    },
+    {
+      "id": "portugues-sessao-secao-cessao-2026-12-05-08h",
+      "topic": "Sessão, seção e cessão: atividade, divisão e ato de ceder",
+      "published_or_updated_on": "2026-12-05",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/sessao-secao-ou-cessao.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/sessao-cessao-ou-secao.htm",
+        "https://www.todamateria.com.br/sessao-seccao-secao-cessao/"
+      ],
+      "duplicate_keys": [
+        "sessão seção cessão",
+        "sessão ou seção",
+        "cessão e seção",
+        "homófonas sessão seção cessão"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-05T08:01:00-03:00",
+        "consulted_at": "2026-12-05T08:01:23-03:00",
+        "selection": null,
+        "reason": "Nenhuma das tendências observadas foi usada como inspiração: não havia relação natural com a pauta gramatical escolhida no planejamento editorial.",
         "educational_link": null
       }
     }
