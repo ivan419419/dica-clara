@@ -175,6 +175,32 @@
         "reason": "Nenhuma das tendências observadas foi usada como inspiração: não havia relação natural com a pauta gramatical escolhida no planejamento editorial.",
         "educational_link": null
       }
+    },
+    {
+      "id": "portugues-viagem-viajem-2026-12-05-19h",
+      "topic": "Viagem ou viajem: substantivo e forma verbal de viajar",
+      "published_or_updated_on": "2026-12-05",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/viagem-ou-viajem.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/viagem-ou-viajem.htm",
+        "https://www.educamaisbrasil.com.br/educacao/dicas/qual-e-a-diferenca-entre-viagem-e-viajem"
+      ],
+      "duplicate_keys": [
+        "viagem ou viajem",
+        "boa viagem ou boa viajem",
+        "viagem substantivo viajem verbo"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-05T19:05:00-03:00",
+        "consulted_at": "2026-12-05T19:05:25-03:00",
+        "selection": null,
+        "reason": "Nenhuma das tendências observadas foi usada como inspiração: não havia ligação natural com a pauta de ortografia escolhida no planejamento editorial.",
+        "educational_link": null
+      }
     }
   ]
 }
