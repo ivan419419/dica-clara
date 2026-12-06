@@ -228,6 +228,33 @@
         "reason": "Nenhuma das tendências observadas foi usada como inspiração: não havia ligação natural suficiente com a pauta linguística escolhida no planejamento editorial.",
         "educational_link": null
       }
+    },
+    {
+      "id": "portugues-afim-a-fim-2026-12-06-19h",
+      "topic": "Afim ou a fim de: semelhança, finalidade e vontade",
+      "published_or_updated_on": "2026-12-06",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/afim-ou-a-fim.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/a-fim-de-afim",
+        "https://brasilescola.uol.com.br/gramatica/a-fim-ou-afim.htm"
+      ],
+      "duplicate_keys": [
+        "afim ou a fim",
+        "a fim de ou afim",
+        "afinidade e finalidade",
+        "afim afins"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-06T19:04:00-03:00",
+        "consulted_at": "2026-12-06T19:04:33-03:00",
+        "selection": null,
+        "reason": "Nenhuma das tendências observadas foi usada para esta pauta: não havia vínculo natural com a distinção linguística do planejamento editorial.",
+        "educational_link": null
+      }
     }
   ]
 }
