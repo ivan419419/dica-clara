@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -199,6 +199,33 @@
         "consulted_at": "2026-12-05T19:05:25-03:00",
         "selection": null,
         "reason": "Nenhuma das tendências observadas foi usada como inspiração: não havia ligação natural com a pauta de ortografia escolhida no planejamento editorial.",
+        "educational_link": null
+      }
+    },
+    {
+      "id": "portugues-mal-mau-2026-12-06-08h",
+      "topic": "Mal ou mau: antônimos, funções e uso temporal de mal",
+      "published_or_updated_on": "2026-12-06",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/mal-ou-mau.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/mau-ou-mal.htm",
+        "https://www.todamateria.com.br/mal-ou-mau/"
+      ],
+      "duplicate_keys": [
+        "mal ou mau",
+        "mau ou mal",
+        "mal bem mau bom",
+        "mau humor ou mal humor"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-06T08:05:00-03:00",
+        "consulted_at": "2026-12-06T08:05:55-03:00",
+        "selection": null,
+        "reason": "Nenhuma das tendências observadas foi usada como inspiração: não havia ligação natural suficiente com a pauta linguística escolhida no planejamento editorial.",
         "educational_link": null
       }
     }
