@@ -300,6 +300,37 @@
         "CPPV cronograma resultado preliminar 08/12"
       ],
       "editorial_note": "Informação recente e ainda útil para inscritos: retificação oficial de 04/12; não apresentada como publicada em 07/12. As inscrições já se encerraram. O cronograma retificado prevalece sobre o anexo IV do edital."
+    },
+    {
+      "id": "portugues-siglas-cpnu-2026-12-07-19h",
+      "topic": "Apresente o nome completo antes da sigla na primeira menção; exemplo Concurso Público Nacional Unificado – CPNU 2",
+      "published_or_updated_on": "2026-12-07",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/como-apresentar-siglas-cpnu.html",
+      "source_urls": [
+        "https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf",
+        "https://www.gov.br/gestao/pt-br/concursonacional"
+      ],
+      "duplicate_keys": [
+        "siglas na primeira menção",
+        "nome por extenso antes da sigla",
+        "sigla sem pontos",
+        "CPNU 2",
+        "Concurso Público Nacional Unificado CPNU"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "page_snapshot_at": "2026-12-07T19:01:45-03:00",
+        "page_reported": "Ativo; o termo “concurso público nacional unificado” aparecia com 5K+ buscas e início indicado como 5h antes da captura.",
+        "selection": "concurso público nacional unificado",
+        "educational_link": "A busca em alta inspirou uma dica de redação para candidatos: definir a sigla CPNU na primeira menção, sem tratar o pico de busca como notícia ou prova de fato.",
+        "rss_checked_at": "2026-12-07T19:03:03-03:00",
+        "rss_latest_pubdate": "2026-12-07T13:40:00-08:00",
+        "rss_latest_pubdate_brasilia": "2026-12-07T18:40:00-03:00",
+        "rss_fresh_within_24h": true
+      }
     }
   ]
 }
