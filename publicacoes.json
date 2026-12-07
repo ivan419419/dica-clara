@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -255,6 +255,51 @@
         "reason": "Nenhuma das tendências observadas foi usada para esta pauta: não havia vínculo natural com a distinção linguística do planejamento editorial.",
         "educational_link": null
       }
+    },
+    {
+      "id": "portugues-acerca-a-cerca-ha-cerca-2026-12-07-08h",
+      "topic": "Acerca de, a cerca de e há cerca de: assunto, distância e tempo decorrido",
+      "published_or_updated_on": "2026-12-07",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/acerca-de-a-cerca-de-ha-cerca-de.html",
+      "source_urls": [
+        "https://mundoeducacao.uol.com.br/gramatica/acerca-cerca-ha-cerca-de.htm",
+        "https://brasilescola.uol.com.br/gramatica/acerca-ou-ha-cercatampouco-ou-tao-pouco.htm"
+      ],
+      "duplicate_keys": [
+        "acerca de ou a cerca de",
+        "há cerca de",
+        "acerca de a cerca de há cerca de"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-07T08:04:00-03:00",
+        "consulted_at": "2026-12-07T08:04:40-03:00",
+        "selection": null,
+        "reason": "Nenhuma tendência observada foi usada para a pauta de Português; escolha editorial sem vínculo natural com os termos observados.",
+        "educational_link": null
+      }
+    },
+    {
+      "id": "cppv-assessores-retificacao-2026-12-07",
+      "topic": "CPPV: retificação de 04/12 altera calendário da seleção de assessores; inscrições encerradas",
+      "published_or_updated_on": "2026-12-07",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "official_announcement_date": "2026-12-04",
+      "url": "https://dicaclara.com.br/cppv-assessores-retificacao-2026.html",
+      "source_urls": [
+        "https://goias.gov.br/inovacao/centro-profissionalizante-paulo-vargas-cppv/",
+        "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Edital_001_PSS_Assessores_CPPV_retificacao_assinado.pdf",
+        "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Edital_002-2026_CPPV_revisado_assinado.pdf"
+      ],
+      "duplicate_keys": [
+        "CPPV assessores edital 002/2026",
+        "CPPV assessores retificação 04/12",
+        "CPPV cronograma resultado preliminar 08/12"
+      ],
+      "editorial_note": "Informação recente e ainda útil para inscritos: retificação oficial de 04/12; não apresentada como publicada em 07/12. As inscrições já se encerraram. O cronograma retificado prevalece sobre o anexo IV do edital."
     }
   ]
 }
