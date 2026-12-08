@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -330,6 +330,36 @@
         "rss_latest_pubdate": "2026-12-07T13:40:00-08:00",
         "rss_latest_pubdate_brasilia": "2026-12-07T18:40:00-03:00",
         "rss_fresh_within_24h": true
+      }
+    },
+    {
+      "id": "portugues-mas-mais-2026-12-08-08h",
+      "topic": "Mas (contraste/porém) e mais (quantidade ou intensidade)",
+      "published_or_updated_on": "2026-12-08",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/mas-ou-mais.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/mas-ou-mais.htm",
+        "https://www.portugues.com.br/gramatica/mas-ou-mais.html"
+      ],
+      "duplicate_keys": [
+        "mas ou mais",
+        "mais ou mas",
+        "mas porém mais menos",
+        "mas conjunção adversativa mais advérbio quantidade intensidade"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "visible_page_updated_at": "2026-12-07T16:49:00-03:00",
+        "consulted_at": "2026-12-08T08:02:50-03:00",
+        "visible_terms_summary": "A página listava “feriado do dia 8 de dezembro” (20K+, ativo, iniciado 11h antes da atualização visível) e outros termos sobretudo de entretenimento e esporte.",
+        "selection": null,
+        "reason": "Não aproveitada: a lista tinha atualização visível de 07/12 16:49, mas os termos pertinentes não estavam confirmadamente atuais para a rodada de 08/12; o termo de feriado já indicava início cerca de 26 horas antes desta consulta, e os demais eram sem relação natural com a pauta linguística. O RSS foi verificado, mas seu pubDate mais recente era 02/12/2026 13:40 -0800, portanto desatualizado. Pauta editorial “mas ou mais”, sem atribuição ao Trends.",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "rss_latest_pubdate": "2026-12-02T13:40:00-08:00",
+        "rss_used": false
       }
     }
   ]
