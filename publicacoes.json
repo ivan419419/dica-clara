@@ -361,6 +361,35 @@
         "rss_latest_pubdate": "2026-12-02T13:40:00-08:00",
         "rss_used": false
       }
+    },
+    {
+      "id": "portugues-encontro-de-ao-encontro-2026-12-08-19h",
+      "topic": "Ao encontro de (acordo/favorável/aproximação) e de encontro a (oposição/choque)",
+      "published_or_updated_on": "2026-12-08",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/ao-encontro-de-de-encontro-a.html",
+      "source_urls": [
+        "https://www.trf3.jus.br/emag/emagconecta/conexaoemag-lingua-portuguesa/de-encontro-a-ao-encontro-de",
+        "https://brasilescola.uol.com.br/gramatica/ao-encontro-ou-encontro-a.htm"
+      ],
+      "duplicate_keys": [
+        "ao encontro de ou de encontro a",
+        "de encontro a vs ao encontro de",
+        "expressões com sentidos opostos"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "visible_updated_at": "2026-12-08T09:18:00-03:00",
+        "consulted_at": "2026-12-08T19:02:50-03:00",
+        "snapshot_summary": "A página atualizada às 09:18 mostrava termos como IPVA 2027, entretenimento e esportes; nenhum tinha relação natural suficiente com a distinção linguística.",
+        "selection": null,
+        "reason": "Nenhuma tendência foi usada: os termos visíveis não ofereciam conexão natural com a pauta. A menção a Nossa Senhora da Conceição/feriado aparecia iniciada 23 horas antes do snapshot matinal, portanto tinha cerca de 33 horas na consulta das 19h e não foi tratada como atual. O RSS foi conferido e seu pubDate mais recente (02/12/2026 13:40 -0800) estava desatualizado. A pauta “ao encontro de/de encontro a” foi editorial, sem atribuição ao Trends.",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "rss_latest_pubdate": "2026-12-02T13:40:00-08:00",
+        "rss_used": false
+      }
     }
   ]
 }
