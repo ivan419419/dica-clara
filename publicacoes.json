@@ -447,6 +447,41 @@
         "rss_url": "https://trends.google.com/trending/rss?geo=BR",
         "rss_used": false
       }
+    },
+    {
+      "id": "portugues-para-eu-para-mim-2026-12-09-19h",
+      "topic": "Para eu ou para mim: identifique o sujeito do infinitivo e o destinatário",
+      "published_or_updated_on": "2026-12-09",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/para-eu-ou-para-mim.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/para-mim-ou-para-eu.htm",
+        "https://www.portugues.com.br/gramatica/para-eu-ou-para-mim-uma-adequacao-ao-discurso.html"
+      ],
+      "duplicate_keys": [
+        "para eu ou para mim",
+        "para eu + verbo no infinitivo",
+        "para mim como complemento ou destinatário",
+        "sujeito do infinitivo após para"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "visible_updated_at": "2026-12-08T09:18:00-03:00",
+        "consulted_at": "2026-12-09T19:05:37-03:00",
+        "page_status": "desatualizada: atualização visível com mais de 24 horas",
+        "snapshot_summary": "A página mostrava Brasil e Past 24 hours, mas a atualização visível era de 08/12 às 09:18. O RSS estava atualizado e seus termos incluíam Neto, Max Dowman, Lille, André Mendonça, vôlei, entretenimento e outros; nenhum tinha ligação natural com a pauta.",
+        "selection": null,
+        "reason": "Nenhuma tendência foi usada: a página estava desatualizada e os termos do RSS, embora atualizados, não tinham relação natural com esta dica de gramática. Pauta escolhida pelo planejamento editorial, sem atribuição ao Google Trends.",
+        "educational_link": null,
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "rss_latest_pubdate": "2026-12-09T13:30:00-08:00",
+        "rss_latest_pubdate_brasilia": "2026-12-09T18:30:00-03:00",
+        "rss_consulted_at": "2026-12-09T19:05:53-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_used": false
+      }
     }
   ]
 }
