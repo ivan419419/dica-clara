@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -388,6 +388,63 @@
         "reason": "Nenhuma tendência foi usada: os termos visíveis não ofereciam conexão natural com a pauta. A menção a Nossa Senhora da Conceição/feriado aparecia iniciada 23 horas antes do snapshot matinal, portanto tinha cerca de 33 horas na consulta das 19h e não foi tratada como atual. O RSS foi conferido e seu pubDate mais recente (02/12/2026 13:40 -0800) estava desatualizado. A pauta “ao encontro de/de encontro a” foi editorial, sem atribuição ao Trends.",
         "rss_url": "https://trends.google.com/trending/rss?geo=BR",
         "rss_latest_pubdate": "2026-12-02T13:40:00-08:00",
+        "rss_used": false
+      }
+    },
+    {
+      "id": "portugues-em-vez-de-ao-inves-de",
+      "topic": "Em vez de (substituição) e ao invés de (oposição), com ressalva de uso",
+      "published_or_updated_on": "2026-12-09",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/em-vez-de-ou-ao-inves-de.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/ao-inves-inves-ou-vez-de.htm",
+        "https://novaescola.org.br/conteudo/205/quando-usar-em-vez-de-e-ao-inves-de",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/em-vez-de-dif-de-ao-inves-de/2814"
+      ],
+      "duplicate_keys": [
+        "em vez de ou ao invés de",
+        "em vez de substituição ao invés de oposição",
+        "ao-inves-de em-vez-de"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (Brazil, geo=BR confirmado na página)",
+        "period": "Past 24 hours",
+        "visible_updated_at": "2026-12-08T09:18:00-03:00",
+        "consulted_at": "2026-12-09T08:04:12-03:00",
+        "snapshot_summary": "Página configurada para Brasil e Past 24 hours; atualização visível em 08/12/2026 às 09:18. Primeira página mostrava 25 de 262 tendências, incluindo IPVA 2027/INSS, esportes, entretenimento, celebridades e finanças.",
+        "selection": null,
+        "reason": "Nenhuma tendência entre as mais relevantes visíveis oferecia ligação natural e útil com a dica linguística ou com a seleção municipal. A associação de “2027” a buscas do INSS não foi forçada para a pauta. A página estava acessível e havia sido atualizada há cerca de 22h46; o RSS não foi consultado.",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "rss_used": false
+      }
+    },
+    {
+      "id": "go-senador-canedo-pss-005-2026-auxiliar-educacional",
+      "topic": "Senador Canedo: PSS nº 005/2026, publicado em 07/12, com 20 vagas temporárias de Auxiliar Educacional",
+      "published_or_updated_on": "2026-12-09",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/senador-canedo-pss-auxiliar-educacional-2026.html",
+      "source_urls": [
+        "https://senadorcanedo.go.gov.br/wp-content/uploads/2026/12/Edital-005.2026.SEMED_.AUXILIAR.EDUCACIONAL.assinado.pdf",
+        "https://senadorcanedo.go.gov.br/processos-seletivos-e-concursos/"
+      ],
+      "duplicate_keys": [
+        "senador canedo processo seletivo auxiliar educacional",
+        "edital 005/2026 senador canedo",
+        "20 vagas temporárias auxiliar educacional"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (Brazil, geo=BR confirmado na página)",
+        "period": "Past 24 hours",
+        "visible_updated_at": "2026-12-08T09:18:00-03:00",
+        "consulted_at": "2026-12-09T08:04:12-03:00",
+        "snapshot_summary": "Página configurada para Brasil e Past 24 hours; atualização visível em 08/12/2026 às 09:18. Primeira página mostrava 25 de 262 tendências, incluindo IPVA 2027/INSS, esportes, entretenimento, celebridades e finanças.",
+        "selection": null,
+        "reason": "Nenhuma tendência entre as mais relevantes visíveis oferecia ligação natural e útil com a dica linguística ou com a seleção municipal. A associação de “2027” a buscas do INSS não foi forçada para a pauta. A página estava acessível e havia sido atualizada há cerca de 22h46; o RSS não foi consultado.",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
         "rss_used": false
       }
     }
