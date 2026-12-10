@@ -523,6 +523,54 @@
           "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/vestibular-da-fatec-registra-mais-de-3-mil-inscritos-no-litoral-de-sp-confira-os-cursos-mais-concorridos.ghtml"
         ]
       }
+    },
+    {
+      "id": "portugues-crase-aquele-aquela-aquilo-2026-12-10-19h",
+      "topic": "Crase em àquele, àquela e àquilo: observe se o verbo ou expressão anterior pede a preposição a",
+      "published_or_updated_on": "2026-12-10",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/crase-aquele-aquela-aquilo.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+        "https://brasilescola.uol.com.br/gramatica/a-crase-os-pronomes-demonstrativos-aquele-aquela-aquilo.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Senado Federal — Manual de Comunicação: Crase",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-10T19:05:40-03:00",
+          "supports": "crase como preposição a + a inicial dos demonstrativos aquele, aquela, aquilo"
+        },
+        {
+          "title": "Brasil Escola — Crase com pronomes demonstrativos",
+          "publication_date": "não indicada no conteúdo consultado",
+          "checked_at": "2026-12-10T19:05:44-03:00",
+          "supports": "a crase ocorre quando o termo anterior exige preposição a; exemplos com referir-se e adaptar-se"
+        }
+      ],
+      "duplicate_keys": [
+        "àquele ou aquele",
+        "àquela ou aquela",
+        "àquilo",
+        "crase com pronomes demonstrativos"
+      ],
+      "editorial_note": "Rodada de quinta-feira às 19h: dica original de Português; não estava programada atualização de concurso, processo seletivo ou vaga nesta janela.",
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR na URL consultada)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-07T16:49:00-03:00 (horário local exibido)",
+        "page_checked_at": "2026-12-10T19:04:51-03:00",
+        "page_fresh_within_24h": false,
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_checked_at": "2026-12-10T19:05:06-03:00",
+        "rss_fresh_within_24h": false,
+        "used": false,
+        "selection": null,
+        "reason": "A página do Trends estava com atualização visível em 07/12 às 16:49 e o RSS mais recente tinha pubDate em 09/12 às 10:00 BRT; ambos tinham mais de 24 horas na consulta. Nenhuma tendência foi tratada como atual. A pauta veio do planejamento editorial de Português, sem relação com Trends."
+      }
     }
   ]
 }
