@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -481,6 +481,47 @@
         "rss_consulted_at": "2026-12-09T19:05:53-03:00",
         "rss_fresh_within_24h": true,
         "rss_used": false
+      }
+    },
+    {
+      "id": "portugues-verbos-comando-questoes-2026-12-10-08h",
+      "topic": "Interpretação: leia o verbo de comando, identifique o alvo e confira as condições da questão",
+      "published_or_updated_on": "2026-12-10",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/verbos-de-comando-questoes.html",
+      "source_urls": [
+        "https://professora.adrianafigueiredocursos.com.br/blog/como-decifrar-o-comando-da-questao-em-portugues-e-evitar-pegadinhas/",
+        "https://portuguesvillare.webnode.com.br/leitura-e-interpreta%C3%A7%C3%A3o/"
+      ],
+      "duplicate_keys": [
+        "verbo de comando em questão",
+        "comando do enunciado",
+        "identifique explique justifique compare",
+        "exceto incorreta sem alteração de sentido",
+        "interpretar o que a banca pede"
+      ],
+      "editorial_note": "Rodada de quinta-feira: dica de Português/interpretação; não é dia programado para atualização de concurso ou vaga.",
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR confirmado na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "visible_updated_at": "2026-12-08T09:18:00-03:00",
+        "consulted_at": "2026-12-10T08:03:43-03:00",
+        "page_status": "desatualizada; atualização visível com mais de 24 horas",
+        "selection": "fatec",
+        "selection_source": "RSS recente; termo fatec (200+) com notícias de UOL Educação e G1 sobre vestibular das Fatecs",
+        "educational_link": "A busca relacionada a vestibular/educação inspirou uma dica de interpretação: localizar o verbo de comando, o alvo e as restrições do enunciado. Aplicável à preparação para provas; a tendência não comprova nenhum dado do artigo.",
+        "reason": "A página principal estava desatualizada, mas o RSS tinha pubDate dentro das últimas 24 horas. O termo fatec tinha relação natural com educação e vestibular; foi usado apenas como inspiração para uma estratégia de leitura de questões, sem reproduzir números ou alegar fatos sobre a seleção.",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "rss_latest_pubdate": "2026-12-09T05:00:00-08:00",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_consulted_at": "2026-12-10T08:03:45-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_used": true,
+        "rss_sample_urls": [
+          "https://educacao.uol.com.br/noticias/2026/12/08/vestibular-das-fatecs-tem-mais-de-56-mil-inscritos-para-2027.ghtm",
+          "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/vestibular-da-fatec-registra-mais-de-3-mil-inscritos-no-litoral-de-sp-confira-os-cursos-mais-concorridos.ghtml"
+        ]
       }
     }
   ]
