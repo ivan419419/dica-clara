@@ -661,6 +661,57 @@
         "educational_link": null,
         "reason": "A página de tendências estava configurada para Brasil e últimas 24 horas, mas a atualização visível era de 07/12/2026 às 16:49; o RSS mais recente tinha pubDate de 09/12/2026 às 10:00 BRT. Ambos estavam fora da janela de 24h; nenhum termo foi tratado como atual nem usado. Dica selecionada pelo planejamento editorial, sem atribuição ao Trends."
       }
+    },
+    {
+      "id": "portugues-concordancia-particula-se-2026-12-11-19h",
+      "topic": "Concordância verbal com “se”: partícula apassivadora (verbo concorda com sujeito) e índice de indeterminação (verbo no singular)",
+      "published_or_updated_on": "2026-12-11",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/concordancia-com-se.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+        "https://www.embrapa.br/manual-de-producao-editorial/topicos-complementares-de-gramatica-e-ortografia"
+      ],
+      "source_details": [
+        {
+          "title": "Senado Federal — Manual de Comunicação: concordância verbal",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-11T19:05:00-03:00",
+          "supports": "Quando a indeterminação do sujeito é indicada por se, o verbo fica na terceira pessoa do singular."
+        },
+        {
+          "title": "Embrapa — Manual de Produção Editorial, apêndice D.1",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-11T19:05:02-03:00",
+          "supports": "Distingue se apassivador (concorda com o sujeito: vende-se casa/vendem-se casas) e índice de indeterminação (singular: precisa-se de operários)."
+        }
+      ],
+      "duplicate_keys": [
+        "concordância verbal com se",
+        "partícula apassivadora",
+        "índice de indeterminação do sujeito",
+        "vendem-se casas",
+        "precisa-se de operários"
+      ],
+      "editorial_note": "Dica de sexta-feira às 19h, distinta da pauta das 08h sobre vírgula no vocativo; não está programada atualização de concurso nesta janela. Tema escolhido pelo planejamento editorial, sem atribuição a tendências desatualizadas.",
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado; geo=BR na URL)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08T09:18:00-03:00 (hora local exibida)",
+        "page_checked_at": "2026-12-11T19:04:36-03:00",
+        "page_fresh_within_24h": false,
+        "page_snapshot_summary": "A página mostrava Brasil · Past 24 hours, porém a atualização visível era 08/12/2026 às 09:18. A lista de tendências estava desatualizada; os termos visíveis (IPVA, 2027, entretenimento e esportes) não foram tratados como atuais.",
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_checked_at": "2026-12-11T19:04:37-03:00",
+        "rss_fresh_within_24h": false,
+        "used": false,
+        "selection": null,
+        "educational_link": null,
+        "reason": "A página estava com atualização visível de 08/12 às 09:18 e o pubDate mais recente do RSS era 09/12 às 10:00 BRT; ambos estavam fora das últimas 24 horas. Nenhum termo foi tratado como atual ou usado. Pauta escolhida pelo planejamento editorial, sem atribuição ao Trends."
+      }
     }
   ]
 }
