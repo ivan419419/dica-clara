@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "items": [
     {
       "id": "dominio-existente-ha-ou-a",
@@ -570,6 +570,96 @@
         "used": false,
         "selection": null,
         "reason": "A página do Trends estava com atualização visível em 07/12 às 16:49 e o RSS mais recente tinha pubDate em 09/12 às 10:00 BRT; ambos tinham mais de 24 horas na consulta. Nenhuma tendência foi tratada como atual. A pauta veio do planejamento editorial de Português, sem relação com Trends."
+      }
+    },
+    {
+      "id": "portugues-virgula-vocativo-2026-12-11-08h",
+      "topic": "Pontuação: isolar o vocativo com vírgula e não separar sujeito e verbo",
+      "published_or_updated_on": "2026-12-11",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/virgula-no-vocativo.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/usos-da-virgula/5042",
+        "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — Usos da vírgula",
+          "publication_date": "2022-11-15",
+          "checked_at": "2026-12-11T08:03:25-03:00",
+          "supports": "Distingue vocativo de sujeito: o vocativo recebe vírgula; não se separa sujeito e verbo."
+        },
+        {
+          "title": "Presidência da República — Manual de Redação",
+          "publication_date": "não indicada no trecho consultado",
+          "checked_at": "2026-12-11T08:03:28-03:00",
+          "supports": "Vocativo seguido de vírgula e vocativos isolados; erro de vírgula entre termos sintaticamente ligados, como sujeito e verbo."
+        }
+      ],
+      "duplicate_keys": [
+        "vocativo com vírgula",
+        "vírgula ao chamar alguém",
+        "vocativo no início no meio e no fim",
+        "não separar sujeito e verbo com vírgula"
+      ],
+      "editorial_note": "Dica inédita na série desta semana, diferente das pautas de verbos de comando (10/12 às 08h) e crase em demonstrativos (10/12 às 19h). Escolhida pelo planejamento editorial; não atribuída ao Trends.",
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "visible_page_updated_at": "2026-12-07T16:49:00-03:00 (horário local exibido)",
+        "page_checked_at": "2026-12-11T08:01:16-03:00",
+        "page_fresh_within_24h": false,
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_checked_at": "2026-12-11T08:01:35-03:00",
+        "rss_fresh_within_24h": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página de tendências estava configurada para Brasil e últimas 24 horas, mas a atualização visível era de 07/12/2026 às 16:49; o RSS mais recente tinha pubDate de 09/12/2026 às 10:00 BRT. Ambos estavam fora da janela de 24h; nenhum termo foi tratado como atual nem usado. Dica selecionada pelo planejamento editorial, sem atribuição ao Trends."
+      }
+    },
+    {
+      "id": "aparecida-educacao-edital-complementar-02-2026-12-11",
+      "topic": "Concurso da Educação de Aparecida: Edital Complementar nº 2 prorroga inscrição e altera requisito de Agente Educativo",
+      "published_or_updated_on": "2026-12-11",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "official_announcement_date": "2026-12-08",
+      "url": "https://dicaclara.com.br/concurso-aparecida-educacao-prorrogado-2026.html",
+      "source_urls": [
+        "https://aparecida.go.gov.br/concurso-da-educacao-de-aparecida-tem-inscricoes-prorrogadas-ate-15-de-dezembro",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/9-edital/173-edital-complementar-n%C2%BA-2.html",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Complementar_N%C2%BA_2_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO_3.pdf",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO_2.pdf",
+        "https://sistemas.institutoverbena.ufg.br/portal/login"
+      ],
+      "duplicate_keys": [
+        "Aparecida de Goiânia concurso Educação atualização 11/12",
+        "Edital Complementar nº 2/2026",
+        "inscrições até 15/12/2026 às 17h",
+        "pagamento taxa até 15/12",
+        "Agente Educativo ensino médio completo",
+        "prova 31/01/2027"
+      ],
+      "editorial_note": "Atualização oficial mais recente, publicada pela Prefeitura e formalizada no Edital Complementar nº 2, de 08/12. Terceira atualização de concurso/emprego da semana após 07/12 e 09/12; dentro do limite de três. A página antiga do formulário mantém o prazo anterior; artigo usa o complemento e o edital consolidado atualizados.",
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "visible_page_updated_at": "2026-12-07T16:49:00-03:00 (horário local exibido)",
+        "page_checked_at": "2026-12-11T08:01:16-03:00",
+        "page_fresh_within_24h": false,
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_checked_at": "2026-12-11T08:01:35-03:00",
+        "rss_fresh_within_24h": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página de tendências estava configurada para Brasil e últimas 24 horas, mas a atualização visível era de 07/12/2026 às 16:49; o RSS mais recente tinha pubDate de 09/12/2026 às 10:00 BRT. Ambos estavam fora da janela de 24h; nenhum termo foi tratado como atual nem usado. Dica selecionada pelo planejamento editorial, sem atribuição ao Trends."
       }
     }
   ]
