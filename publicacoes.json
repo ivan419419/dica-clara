@@ -1,6 +1,65 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "items": [
+    {
+      "id": "portugues-retificar-ratificar-dica-clara-2026-12-13-08h",
+      "topic": "Retificar (corrigir) e ratificar (confirmar/reafirmar): como escolher em avisos e textos de concurso",
+      "published_or_updated_on": "2026-12-13",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/retificar-ou-ratificar-dica-clara.html",
+      "source_urls": [
+        "https://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/retificar",
+        "https://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/ratificar"
+      ],
+      "source_details": [
+        {
+          "title": "Michaelis — verbete “retificar”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-13T08:04:24-03:00",
+          "supports": "Retificar: corrigir o que não está correto ou emendar; inclui uso editorial de corrigir erro em publicação."
+        },
+        {
+          "title": "Michaelis — verbete “ratificar”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-13T08:04:24-03:00",
+          "supports": "Ratificar: confirmar, reafirmar ou aprovar formalmente; a escolha no exemplo distingue confirmação de correção."
+        }
+      ],
+      "duplicate_keys": [
+        "retificar ou ratificar",
+        "retificar corrigir informação",
+        "ratificar confirmar decisão",
+        "retificado ou ratificado",
+        "verbos em avisos e comunicados"
+      ],
+      "editorial_note": "Dica de escrita clara que distingue corrigir um dado de confirmar uma decisão, em abordagem cotidiana e com exemplo hipotético. Domingo: esta rodada é dedicada à dica de Português; não há atualização programada de concurso, processo seletivo ou vaga.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Domingo: esta rodada é dedicada à dica de Português; atualizações de concurso, processo seletivo e vaga são previstas para segunda, quarta e sexta às 08h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08T09:18:00-03:00",
+        "page_checked_at": "2026-12-13T08:03-03:00",
+        "page_fresh_within_24h": false,
+        "page_snapshot_summary": "Página configurada para Brasil e Past 24 hours, mas a atualização visível era de 08/12/2026 às 09:18 BRT; não foi tratada como retrato atual.",
+        "rss_latest_pubdate": "2026-12-13T02:20:00-08:00",
+        "rss_latest_pubdate_brasilia": "2026-12-13T07:20:00-03:00",
+        "rss_checked_at": "2026-12-13T08:03-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_response_http_status": 200,
+        "rss_items_checked": 10,
+        "selection": "concurso público",
+        "selection_source": "RSS oficial atualizado, pubDate mais recente 07:20 BRT; termo observado entre os itens consultados.",
+        "used": true,
+        "educational_link": "A expressão inspirou apenas exemplos hipotéticos de linguagem de edital/concurso; não sustenta notícia, edital ou dado de seleção atual.",
+        "reason": "A página principal estava desatualizada, mas o RSS oficial tinha pubDate dentro das últimas 24h. “Concurso público” tinha ligação natural com o público-alvo e foi usado somente como contexto linguístico. Nenhum evento atual foi inferido do Trends."
+      }
+    },
     {
       "id": "dominio-existente-ha-ou-a",
       "topic": "Há para tempo decorrido e a para tempo futuro",
