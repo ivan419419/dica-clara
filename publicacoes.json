@@ -2,6 +2,71 @@
   "updated_at": "2026-12-13",
   "items": [
     {
+      "id": "portugues-assistir-regencia-dica-clara-2026-12-13-19h",
+      "topic": "Assistir a uma palestra ou assistir uma pessoa: a preposição depende do sentido do verbo",
+      "published_or_updated_on": "2026-12-13",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/assistir-a-ou-assistir-alguem-dica-clara.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/assistir"
+      ],
+      "source_details": [
+        {
+          "title": "Senado Federal — Manual de Comunicação: Assistir",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-13T19:07:53-03:00",
+          "supports": "No sentido de estar presente/presenciar, assistir é transitivo indireto (assistir à votação); no sentido de auxiliar, ajudar ou socorrer, é transitivo direto (assistir o senador)."
+        }
+      ],
+      "duplicate_keys": [
+        "assistir a ou assistir alguém",
+        "assistir à palestra",
+        "regência do verbo assistir",
+        "assistir a alguém no sentido de auxiliar",
+        "assistir no sentido de presenciar",
+        "assistir no sentido de socorrer",
+        "preposição a com assistir"
+      ],
+      "editorial_note": "Dica de escrita clara de domingo às 19h: a preposição muda conforme se fala de presenciar ou de ajudar. Exemplos cotidianos e exercício curto; sem relação atribuída ao Trends.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Domingo: esta rodada é dedicada à dica de Português; atualizações de concurso, processo seletivo e vaga são previstas para segunda, quarta e sexta às 08h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08T09:18:00-03:00",
+        "page_checked_at": "2026-12-13T19:06:08-03:00",
+        "page_fresh_within_24h": false,
+        "page_snapshot_summary": "A página mostrou Brazil e Past 24 hours, mas a atualização visível era 08/12/2026 às 09:18 BRT; foi considerada desatualizada.",
+        "rss_latest_pubdate": "2026-12-13T13:50:00-08:00",
+        "rss_latest_pubdate_brasilia": "2026-12-13T18:50:00-03:00",
+        "rss_checked_at": "2026-12-13T19:06:51-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_response_http_status": 200,
+        "rss_items_checked": 10,
+        "rss_terms_checked": [
+          "mell muzzillo",
+          "estádio",
+          "cocaína",
+          "vinicius júnior",
+          "carlos espí",
+          "pacers x pistons",
+          "jude bellingham",
+          "real",
+          "gshow votação",
+          "nfl hoje"
+        ],
+        "used": false,
+        "selection": null,
+        "educational_link": null,
+        "reason": "O Trends estava configurado para Brasil e últimas 24 horas, mas sua atualização visível era de 08/12 às 09:18. O RSS oficial, consultado diretamente, era recente (último pubDate às 18:50 BRT); nenhum dos dez termos tinha relação natural com esta dica de Português. A pauta veio do planejamento editorial, sem atribuição a tendências."
+      }
+    },
+    {
       "id": "portugues-retificar-ratificar-dica-clara-2026-12-13-08h",
       "topic": "Retificar (corrigir) e ratificar (confirmar/reafirmar): como escolher em avisos e textos de concurso",
       "published_or_updated_on": "2026-12-13",
