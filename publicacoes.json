@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "items": [
+    {
+      "id": "portugues-ponto-e-virgula-listas-dica-clara-2026-12-14-08h",
+      "topic": "Ponto e vírgula em listas: separe itens complexos e torne comunicados mais fáceis de ler",
+      "published_or_updated_on": "2026-12-14",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/ponto-e-virgula-em-listas-dica-clara.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/ponto-e-virgula",
+        "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf"
+      ],
+      "source_details": [
+        {
+          "title": "Senado Federal — Manual de Comunicação: Ponto e vírgula",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-14T08:06:52-03:00",
+          "supports": "Uso para separar orações com vírgulas internas e itens de uma enumeração."
+        },
+        {
+          "title": "Presidência da República — Manual de Redação, seção 11.9.2",
+          "publication_date": "não indicada no trecho consultado",
+          "checked_at": "2026-12-14T08:06:00-03:00",
+          "supports": "Uso entre estruturas coordenadas com vírgulas internas e para ênfase; uso contextual, não obrigatório em toda lista."
+        }
+      ],
+      "duplicate_keys": [
+        "ponto e vírgula em enumeração",
+        "ponto e vírgula em listas",
+        "separar itens com vírgulas internas",
+        "pontuação em listas complexas"
+      ],
+      "editorial_note": "Dica gramatical original distinta de assistir (13/12 às 19h); “formatura” foi usada apenas como inspiração para cenário fictício, sem citar tendência como evidência.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "related_id": "concurso-docente-ifg-002-2026-inscricoes"
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado na página)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-14T08:05:00-03:00",
+        "page_checked_at": "2026-12-14T08:05:35-03:00",
+        "page_fresh_within_24h": true,
+        "selection": "formatura",
+        "used": true,
+        "page_snapshot_summary": "“formatura”: ativa, 10 mil+ pesquisas, início há 16 horas na página atualizada às 08:05.",
+        "educational_link": "O termo relacionado a educação inspirou apenas cenário fictício de enumeração para demonstrar a pontuação; a tendência não comprova nenhum fato.",
+        "rss_checked_at": "2026-12-14T08:05:20-03:00",
+        "rss_latest_pubdate_brasilia": "2026-12-14T07:40:00-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_used": false,
+        "reason": "Página principal estava atualizada; o RSS não foi usado como alternativa para escolher a pauta."
+      }
+    },
+    {
+      "id": "concurso-docente-ifg-002-2026-inscricoes",
+      "topic": "IFG: concurso com 63 vagas de professor e prazo de inscrição de 17/12/2026 a 14/01/2027",
+      "published_or_updated_on": "2026-12-14",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "official_announcement_date": "2026-12-03",
+      "official_announcement_last_updated": "2026-12-11T13:29:00-03:00",
+      "url": "https://dicaclara.com.br/ifg-vagas-professores-inscricoes-2026.html",
+      "source_urls": [
+        "https://www.ifg.edu.br/documentos/17-ifg/ultimas-noticias/48928-concurso-docente-ifg-2026",
+        "https://www.institutoaocp.org.br/concursos/730",
+        "https://arquivos-site.institutoaocp.org.br/publicacoes/e4e80604-94fc-47ba-96cf-62248530644a.pdf"
+      ],
+      "source_details": [
+        {
+          "title": "IFG — 63 vagas para professores",
+          "publication_date": "2026-12-03",
+          "last_updated": "2026-12-11T13:29:00-03:00",
+          "checked_at": "2026-12-14T08:06:25-03:00",
+          "supports": "63 vagas, salários, áreas, datas de inscrição, isenção e provas."
+        },
+        {
+          "title": "Instituto AOCP — página do certame",
+          "checked_at": "2026-12-14T08:07:26-03:00",
+          "supports": "Página dinâmica identificada e lida: em Publicações, edital de abertura 002/2026 de 03/12; nenhum outro documento visível no momento da consulta."
+        },
+        {
+          "title": "Instituto AOCP — Edital de Abertura nº 002/2026, especialmente Anexo I",
+          "checked_at": "2026-12-14T08:07:41-03:00",
+          "supports": "Períodos de inscrição, isenção e documentação, taxa, pagamento e data da prova dissertativa."
+        }
+      ],
+      "duplicate_keys": [
+        "concurso docente IFG 002/2026",
+        "63 vagas professor IFG",
+        "inscrição 17 dezembro IFG",
+        "professor EBTT IFG 14 janeiro 2027"
+      ],
+      "editorial_note": "Cobertura de serviço original para esta rodada, baseada em edital de 03/12 e matéria do IFG atualizada em 11/12; a notícia não é apresentada como se o edital fosse novo em 14/12. Inscrições ainda não abertas. A página da banca foi conferida em 14/12; orientar consulta a posteriores comunicados.",
+      "google_trends": {
+        "used": false,
+        "selection": null,
+        "reason": "Cobertura baseada em edital e notícia oficiais, não em tendência; a consulta da rodada consta na dica de Português."
+      }
+    },
     {
       "id": "portugues-assistir-regencia-dica-clara-2026-12-13-19h",
       "topic": "Assistir a uma palestra ou assistir uma pessoa: a preposição depende do sentido do verbo",
