@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "items": [
+    {
+      "id": "portugues-salario-minimo-hifen-dica-clara-2026-12-15-08h",
+      "topic": "Salário mínimo (remuneração) e salário-mínimo (trabalhador): distinção de sentido e plurais em textos públicos",
+      "published_or_updated_on": "2026-12-15",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/salario-minimo-ou-salario-minimo-dica-clara.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/salario-minimo-salario-minimo"
+      ],
+      "source_details": [
+        {
+          "title": "Senado Federal — Manual de Comunicação: “Salário mínimo/salário-mínimo”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-15T08:04:17-03:00",
+          "supports": "Salário mínimo (sem hífen) nomeia a remuneração; salário-mínimo (com hífen), o trabalhador que recebe esse valor. Plurais: salários mínimos e salários-mínimos."
+        }
+      ],
+      "duplicate_keys": [
+        "salário mínimo ou salário-mínimo",
+        "salários mínimos ou salários-mínimos",
+        "hífen em salário-mínimo",
+        "salário como remuneração e como nome de trabalhador"
+      ],
+      "editorial_note": "A tendência “salário mínimo” inspirou uma dica prática de escrita para leitura de notícias sobre renda e trabalho; não se inferem valores, reajustes ou fatos de política salarial.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Terça-feira; atualizações de concurso/processo seletivo/vaga são previstas para segunda, quarta e sexta na rodada das 08h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (Brazil, geo=BR confirmado na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-15T06:03:00-03:00",
+        "page_checked_at": "2026-12-15T08:04:41-03:00",
+        "page_fresh_within_24h": true,
+        "page_snapshot_summary": "Google Trends Brasil, filtro Past 24 hours; atualização visível em 15/12/2026 às 06:03 (horário local exibido). “salário mínimo”: 100K+ pesquisas, ativo, +600%, iniciado há 18h; expansão relacionada inclui “INSS”.",
+        "selection": "salário mínimo",
+        "used": true,
+        "educational_link": "A expressão em alta inspirou uma distinção de escrita pertinente a notícias de renda e trabalho: salário mínimo (remuneração) versus salário-mínimo (trabalhador), além dos plurais. A tendência não comprova valor ou reajuste.",
+        "rss_checked": false,
+        "rss_used": false,
+        "reason": "A página principal estava atualizada nas últimas 24 horas; o RSS não foi necessário como alternativa."
+      }
+    },
     {
       "id": "portugues-tampouco-tao-pouco-dica-clara-2026-12-14-19h",
       "topic": "Tampouco (também não) e tão pouco (quantidade pequena): distinção em exemplos de escrita cotidiana",
