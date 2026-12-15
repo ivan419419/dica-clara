@@ -395,3 +395,21 @@
     .jobs-count span{margin-top:0;}
     .jobs-roles,.jobs-links{grid-template-columns:1fr;}
   }
+
+  /* Sofia / Português Fácil */
+  .sofia-foto{width:210px;height:210px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);justify-self:center;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;}
+  .btn{display:inline-block;padding:12px 18px;border:1.5px solid var(--gold);border-radius:999px;color:var(--paper);text-decoration:none;font-weight:600;font-size:14.5px;}
+  .btn:hover{background:rgba(201,154,59,0.16);}
+  .btn-gold{background:var(--gold);color:var(--ink);}
+  .btn-gold:hover{background:#dcb45e;}
+  .sofia-start{margin-bottom:44px;}
+  .sofia-k{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold-dark);margin:0 0 8px;}
+  .sofia-start h2,.concurso-head h2{font-family:'Fraunces',serif;font-weight:600;font-size:28px;color:var(--ink);margin:0 0 16px;}
+  .sofia-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);}
+  .sofia-card{background:var(--paper);padding:18px 16px;display:flex;flex-direction:column;gap:6px;}
+  .sofia-card strong{font-family:'Fraunces',serif;font-size:18px;color:var(--ink);}
+  .sofia-card span{font-size:14px;line-height:1.55;color:var(--text-muted);}
+  .concurso-head{margin-bottom:28px;}
+  .concurso-head p:last-child{font-size:15.5px;line-height:1.65;color:var(--text-muted);margin:0;max-width:58ch;}
+  @media (max-width:640px){.sofia-foto{width:160px;height:160px;}.sofia-cards{grid-template-columns:1fr;}}
