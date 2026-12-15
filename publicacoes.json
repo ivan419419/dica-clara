@@ -2,6 +2,64 @@
   "updated_at": "2026-12-15",
   "items": [
     {
+      "id": "portugues-anexo-em-anexo-dica-clara-2026-12-15-19h",
+      "topic": "Anexo ou em anexo: concordância do adjetivo e invariabilidade da expressão em mensagens cotidianas",
+      "published_or_updated_on": "2026-12-15",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/anexo-ou-em-anexo-dica-clara.html",
+      "source_urls": [
+        "https://manual-editorial.incaper.es.gov.br/capitulo_onze.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Incaper — Manual Editorial, capítulo 11: Linguagem, gramática e ortografia, seção “Anexo x Em anexo”",
+          "publication_date": "não indicada no material consultado",
+          "checked_at": "2026-12-15T19:02:57-03:00",
+          "supports": "Anexo, quando adjetivo, varia em gênero e número de acordo com o substantivo; a expressão em anexo é invariável."
+        }
+      ],
+      "duplicate_keys": [
+        "anexo ou em anexo",
+        "anexo anexos anexa anexas",
+        "em anexo invariável",
+        "concordância de anexo em e-mails"
+      ],
+      "editorial_note": "Dica original de Português das 19h, adaptada para mensagens e avisos e diferente da dica das 08h sobre salário mínimo; sem relação artificial com buscas em alta.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Terça-feira, fora da janela de busca/publicação de atualização de concurso, processo seletivo ou vaga, prevista para segunda, quarta e sexta às 08h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08T09:18:00-03:00",
+        "page_checked_at": "2026-12-15T19:01:40-03:00",
+        "page_fresh_within_24h": false,
+        "page_snapshot_summary": "A página mostrou localização Brazil/Brasil e período Past 24 hours, mas a atualização visível permanecia em 08/12/2026 às 09:18 BRT; desatualizada.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "rss_checked_at": "2026-12-15T19:02:57-03:00",
+        "rss_http_status": 200,
+        "rss_latest_pubdate": "Tue, 15 Dec 2026 13:40:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-15T18:40:00-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_sample_terms_reviewed": [
+          "denzel washington",
+          "villarreal x",
+          "piso farmacêutico",
+          "cinemark",
+          "willian gomes de siqueira",
+          "itub4"
+        ],
+        "rss_used": true,
+        "reason": "A página principal estava desatualizada; o RSS foi usado como alternativa e atualizado em 15/12 às 18:40 BRT. As tendências consultadas não ofereciam ligação natural com a regra “anexo/em anexo”; a dica veio do planejamento editorial. “Piso farmacêutico” não foi aproveitado para evitar conexão forçada e repetição do tema de remuneração publicado às 08h."
+      }
+    },
+    {
       "id": "portugues-salario-minimo-hifen-dica-clara-2026-12-15-08h",
       "topic": "Salário mínimo (remuneração) e salário-mínimo (trabalhador): distinção de sentido e plurais em textos públicos",
       "published_or_updated_on": "2026-12-15",
