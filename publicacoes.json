@@ -1,6 +1,144 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
+    {
+      "id": "portugues-traz-tras-dica-clara-2026-12-16-08h",
+      "topic": "Traz (verbo trazer) e trás (posição): diferença para mensagens, avisos e escrita cotidiana",
+      "published_or_updated_on": "2026-12-16",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/traz-ou-tras-dica-clara.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/traz-ou-tras.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Brasil Escola — “Traz ou trás”, Guilherme Viana",
+          "publication_date": "consultado em 2026-12-16; não indicada na página",
+          "checked_at": "2026-12-16T08:04:01-03:00",
+          "supports": "Traz é a 3ª pessoa do singular do presente do indicativo do verbo trazer; trás indica posição e ocorre em locuções como por trás e para trás."
+        }
+      ],
+      "duplicate_keys": [
+        "traz ou trás",
+        "traz do verbo trazer",
+        "trás indica posição",
+        "por trás para trás",
+        "parte de trás"
+      ],
+      "editorial_note": "Dica original de Português escolhida pelo planejamento editorial; distinta da dica de 15/12 às 19h sobre anexo/em anexo. O Google Trends e seu RSS estavam desatualizados, então nenhum termo foi tratado como atual.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Quarta-feira às 08h: documento oficial do CPPV, assinado em 11/12, acrescenta a etapa de entrevistas dos editais 001/2026 e 002/2026; horários atuais de 16 e 17/12, local, prazo e orientações confirmados.",
+        "url": "https://dicaclara.com.br/cppv-entrevistas-gerentes-assessores-2026.html",
+        "source_urls": [
+          "https://goias.gov.br/inovacao/centro-profissionalizante-paulo-vargas-cppv/",
+          "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Editais-001-e-002-2026-Convocacao-e-cronograma-das-entrevistas.pdf"
+        ]
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (Brazil/Brasil e geo=BR confirmados na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08T09:18:00-03:00",
+        "page_checked_at": "2026-12-16T08:02:30-03:00",
+        "page_fresh_within_24h": false,
+        "page_snapshot_summary": "A página mostrou Brasil/Brazil e o filtro Past 24 hours, mas sua atualização visível era 08/12/2026 às 09:18 BRT.",
+        "rss_checked_at": "2026-12-16T08:03:02-03:00",
+        "rss_http_status": 200,
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_fresh_within_24h": false,
+        "rss_sample_terms_reviewed": [
+          "zaporizhzhya"
+        ],
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "rss_used": false,
+        "reason": "A página principal estava desatualizada e o item mais recente do RSS também tinha mais de 24 horas; nenhuma busca foi tratada como atual. A dica veio do planejamento editorial, sem atribuição ao Trends."
+      }
+    },
+    {
+      "id": "cppv-entrevistas-editais-001-002-2026-dica-clara-2026-12-16-08h",
+      "topic": "CPPV/SECTI-GO: cronograma presencial de entrevistas dos Editais 001/2026 e 002/2026 em Goiânia, de 14 a 17/12",
+      "published_or_updated_on": "2026-12-16",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/cppv-entrevistas-gerentes-assessores-2026.html",
+      "source_urls": [
+        "https://goias.gov.br/inovacao/centro-profissionalizante-paulo-vargas-cppv/",
+        "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Editais-001-e-002-2026-Convocacao-e-cronograma-das-entrevistas.pdf",
+        "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Edital_001_final_assinado.pdf",
+        "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Edital_002-2026_CPPV_revisado_assinado.pdf"
+      ],
+      "source_details": [
+        {
+          "title": "SECTI-GO/CPPV — página oficial do Centro Profissionalizante Paulo Vargas",
+          "publication_date": "atualizada em 2026-12-11",
+          "checked_at": "2026-12-16T08:03:32-03:00",
+          "supports": "Lista os Editais 001/2026 (gerentes), 002/2026 (assessores), resultados finais da análise curricular e o documento oficial de convocação/cronograma."
+        },
+        {
+          "title": "CPPV — Convocação e cronograma das entrevistas, Editais 001/2026 e 002/2026",
+          "publication_date": "2026-12-11 (Goiânia, assinatura da Comissão de Seleção)",
+          "checked_at": "2026-12-16T08:03:32-03:00",
+          "supports": "Entrevistas presenciais da 2ª etapa de 14 a 17/12; janelas de 16/12 (08h–12h e 14h–18h30) e 17/12 (08h–12h); local, antecedência de 15 minutos, tolerância máxima de 10 minutos, documento com foto, ausência/remarcação conforme edital. Horários individuais constam da convocação."
+        },
+        {
+          "title": "CPPV — Edital 001/2026 para seleção de gerentes",
+          "publication_date": "não indicada no arquivo; consultado em 2026-12-16",
+          "checked_at": "2026-12-16T08:03:32-03:00",
+          "supports": "Base editalícia da seleção de gerentes e da etapa de entrevista."
+        },
+        {
+          "title": "CPPV — Edital 002/2026 para seleção de assessores",
+          "publication_date": "não indicada no arquivo; consultado em 2026-12-16",
+          "checked_at": "2026-12-16T08:03:32-03:00",
+          "supports": "Base editalícia da seleção de assessores e da etapa de entrevista."
+        }
+      ],
+      "duplicate_keys": [
+        "CPPV entrevistas de gerentes e assessores",
+        "CPPV cronograma 14 a 17/12/2026",
+        "CPPV Edital 001/2026 entrevistas",
+        "CPPV Edital 002/2026 entrevistas"
+      ],
+      "editorial_note": "Atualização de fase oficial publicada após a matéria de retificação do CPPV de 07/12. Não é nova abertura de inscrições; a convocação vale apenas aos candidatos listados. Não reproduzir inscrições nem CPFs mascarados.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Quarta-feira às 08h: documento oficial do CPPV, assinado em 11/12, acrescenta a etapa de entrevistas dos editais 001/2026 e 002/2026; horários atuais de 16 e 17/12, local, prazo e orientações confirmados.",
+        "url": "https://dicaclara.com.br/cppv-entrevistas-gerentes-assessores-2026.html",
+        "source_urls": [
+          "https://goias.gov.br/inovacao/centro-profissionalizante-paulo-vargas-cppv/",
+          "https://goias.gov.br/inovacao/wp-content/uploads/sites/26/2026/12/Editais-001-e-002-2026-Convocacao-e-cronograma-das-entrevistas.pdf"
+        ]
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (Brazil/Brasil e geo=BR confirmados na página)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08T09:18:00-03:00",
+        "page_checked_at": "2026-12-16T08:02:30-03:00",
+        "page_fresh_within_24h": false,
+        "page_snapshot_summary": "A página mostrou Brasil/Brazil e o filtro Past 24 hours, mas sua atualização visível era 08/12/2026 às 09:18 BRT.",
+        "rss_checked_at": "2026-12-16T08:03:02-03:00",
+        "rss_http_status": 200,
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_fresh_within_24h": false,
+        "rss_sample_terms_reviewed": [
+          "zaporizhzhya"
+        ],
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "rss_used": false,
+        "reason": "A página principal estava desatualizada e o item mais recente do RSS também tinha mais de 24 horas; nenhuma busca foi tratada como atual. A dica veio do planejamento editorial, sem atribuição ao Trends."
+      }
+    },
     {
       "id": "portugues-anexo-em-anexo-dica-clara-2026-12-15-19h",
       "topic": "Anexo ou em anexo: concordância do adjetivo e invariabilidade da expressão em mensagens cotidianas",
