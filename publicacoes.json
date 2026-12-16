@@ -2,6 +2,73 @@
   "updated_at": "2026-12-16",
   "items": [
     {
+      "id": "portugues-eminente-iminente-dica-clara-20261216-08h-2026-12-16-19h",
+      "topic": "Iminente (prestes a acontecer) e eminente (notável): distinção prática em avisos e conversas cotidianas",
+      "published_or_updated_on": "2026-12-16",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/eminente-ou-iminente-dica-clara.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/iminente-ou-eminente.htm",
+        "https://www.tjsp.jus.br/Download/EJUS/AVAS/DicasLinguaPortuguesa/eminente.pdf"
+      ],
+      "source_details": [
+        {
+          "title": "Brasil Escola — “Iminente ou eminente?”",
+          "publication_date": "não indicada na página; consultada em 2026-12-16",
+          "checked_at": "2026-12-16T19:03:08-03:00",
+          "supports": "Iminente significa prestes a acontecer; eminente significa notável, excelente ou de posição elevada. Ambos são adjetivos."
+        },
+        {
+          "title": "Tribunal de Justiça de São Paulo, Escola Judicial dos Servidores — “Eminente/Iminente”",
+          "publication_date": "não indicada no PDF; consultado em 2026-12-16",
+          "checked_at": "2026-12-16T19:03:19-03:00",
+          "supports": "Eminente: qualidade/excelência, nobre ou sublime; iminente: algo prestes a acontecer."
+        }
+      ],
+      "duplicate_keys": [
+        "iminente ou eminente",
+        "eminente notável ilustre",
+        "iminente próximo prestes a acontecer",
+        "risco iminente",
+        "diferença parônimos eminente iminente"
+      ],
+      "editorial_note": "Dica original do slot das 19h, distinta da dica das 08h sobre traz/trás. Não foi conectada a uma busca em alta por falta de relação natural.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Slot das 19h dedicado à dica de Português; atualizações oficiais de concursos/processos seletivos ou vagas são buscadas na rodada das 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (URL geo=BR e marca de seleção ao lado de Brazil confirmadas)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-16 17:02 (como exibido; fuso não indicado)",
+        "page_checked_at": "2026-12-16T19:02:27-03:00",
+        "page_fresh_within_24h": true,
+        "page_snapshot_summary": "A página confirmou Brazil selecionado (geo=BR), período Past 24 hours e atualização visível “Updated Dec 16, 5:02 PM”. Termos visíveis incluíam buscas esportivas e de entretenimento, além de pé-de-meia, salário, nota ENAMED e exoneração.",
+        "page_terms_reviewed": [
+          "psg x sundowns",
+          "liverpool x bournemouth",
+          "pé-de-meia",
+          "salário",
+          "nota enamed faculdades",
+          "exoneração"
+        ],
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "Nenhuma tendência observada tinha relação natural com a distinção ortográfica escolhida; a pauta veio do planejamento editorial, sem atribuição ao Trends.",
+        "rss_checked_at": "2026-12-16T19:02:25-03:00",
+        "rss_http_status": 200,
+        "rss_latest_pubdate": "Wed, 16 Dec 2026 13:40:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-16T18:40:00-03:00",
+        "rss_fresh_within_24h": true,
+        "rss_used": false,
+        "rss_use_note": "A página principal estava atualizada nas últimas 24 horas; o RSS foi consultado, mas não foi usado como alternativa."
+      }
+    },
+    {
       "id": "portugues-traz-tras-dica-clara-2026-12-16-08h",
       "topic": "Traz (verbo trazer) e trás (posição): diferença para mensagens, avisos e escrita cotidiana",
       "published_or_updated_on": "2026-12-16",
