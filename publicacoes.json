@@ -2,6 +2,78 @@
   "updated_at": "2026-12-17",
   "items": [
     {
+      "id": "portugues-proclise-palavras-negativas-dica-clara-2026-12-17-19h",
+      "topic": "Palavras negativas como não, nunca e ninguém atraem o pronome oblíquo: exemplos de próclise em frases cotidianas",
+      "published_or_updated_on": "2026-12-17",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/proclise-palavras-negativas-dica-clara.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/uso-mesoclise-proclise.htm",
+        "https://mundoeducacao.uol.com.br/gramatica/proclise-mesoclise-enclise.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Brasil Escola — “Próclise, mesóclise e ênclise”",
+          "publication_date": "2026 (conforme a citação exibida na página; consultada em 2026-12-17)",
+          "checked_at": "2026-12-17T19:05:51-03:00",
+          "supports": "Próclise posiciona o pronome antes do verbo; palavras negativas como não, nunca, jamais e ninguém são atrativas."
+        },
+        {
+          "title": "Mundo Educação — “Próclise, mesóclise e ênclise: como usar?”",
+          "publication_date": "não indicada no artigo; consultado em 2026-12-17",
+          "checked_at": "2026-12-17T19:05:49-03:00",
+          "supports": "Palavras negativas (não, nem, nunca, ninguém, nenhum, nada) atraem o pronome para antes do verbo; exemplos incluem “Não me avisaram” e “Ninguém se apresentou”."
+        }
+      ],
+      "duplicate_keys": [
+        "proclise palavras negativas",
+        "nao se esqueca",
+        "nao me avisaram",
+        "ninguem se apresentou",
+        "posicao do pronome com nao"
+      ],
+      "editorial_note": "Dica inédita no histórico dos dois sites e distinta da publicação das 08h sobre comprimento/cumprimento. Nenhuma tendência atual tinha relação natural com a regra; pauta editorial sem atribuição ao Trends.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Rodada das 19h dedicada à dica de Português; a checagem de concursos/processos seletivos e vagas em Goiás ocorre às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; a página indicou Brazil no título e na seleção de localidade)",
+        "period": "Past 24 hours / Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-17 22:05 (como exibido pelo extrator; a consulta ocorreu às 19:05 BRT)",
+        "page_checked_at": "2026-12-17T19:05:25-03:00",
+        "page_fresh_within_24h": true,
+        "page_time_zone_note": "A interface informa que os horários aparecem no fuso local; o horário de atualização estava no mesmo dia e aproximadamente no momento da consulta BRT.",
+        "page_snapshot_summary": "A página confirmou Brazil selecionado, período Past 24 hours e atualização visível “Trends · 12/17/26, 10:05 PM”. Termos incluíam eventos esportivos/entretenimento, Cajamar, juiz, Libertadores 2027, liquidação, Polícia Militar, arborização e outros.",
+        "page_terms_reviewed": [
+          "real ávila x real madrid",
+          "selton mello",
+          "leiria x porto",
+          "benfica x tondela",
+          "cajamar",
+          "juiz",
+          "libertadores 2027",
+          "liquidação",
+          "polícia militar",
+          "mirante da serra do rio do rastro",
+          "vizinho",
+          "arborização",
+          "rodrigo bacellar"
+        ],
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "Nenhuma tendência exibida tinha relação natural com colocação pronominal após palavras negativas; a dica veio do planejamento editorial, sem atribuição ao Trends.",
+        "rss_checked": false,
+        "rss_checked_at": null,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "A página principal estava atualizada; o RSS não foi consultado."
+      }
+    },
+    {
       "id": "portugues-comprimento-cumprimento-dica-clara-2026-12-17-08h",
       "topic": "Comprimento (extensão) e cumprimento (saudação ou realização): como escolher a grafia em avisos e conversas",
       "published_or_updated_on": "2026-12-17",
