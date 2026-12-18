@@ -1,6 +1,166 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
+    {
+      "id": "oportunidade-professores-luziania-edital-101-2026-dica-clara-2026-12-18-08h",
+      "topic": "Oportunidade em Luziânia: Edital SMEL 101/2026 para Professor II, 41 vagas imediatas e 900 de cadastro reserva; inscrições até 18/12/2026",
+      "title": "Último dia: Luziânia recebe inscrições para seleção temporária de professores — Dica Clara",
+      "published_or_updated_on": "2026-12-18",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/selecao-professores-luziania-101-2026-dica-clara.html",
+      "source_urls": [
+        "https://educacao.luziania.go.gov.br/edital-no-101-2026-smel-processo-seletivo-simplificado-para-contratacao-temporaria-de-professores-ii/",
+        "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-101-Processo-seletivo-para-professores-anos-finais-1-1.pdf",
+        "https://educacao.luziania.go.gov.br/ipheewee/2026/12/RETIFICACAO-DO-EDITAL-101-2026.pdf",
+        "https://processoseletivo.educacao.luziania.go.gov.br/editais/10120260-0000-4000-8000-000000000101"
+      ],
+      "source_details": [
+        {
+          "title": "SMEL Luziânia — Edital nº 101/2026, publicação oficial",
+          "publication_date": "14 de dezembro de 2026 (data do edital assinado)",
+          "checked_at": "2026-12-18T08:08:42-03:00",
+          "supports": "Objeto da seleção, 41 vagas imediatas, 900 de cadastro reserva, componentes, requisitos, remuneração, inscrição e etapas."
+        },
+        {
+          "title": "SMEL Luziânia — Edital nº 101/2026 (PDF original)",
+          "publication_date": "14 de dezembro de 2026",
+          "checked_at": "2026-12-18T08:08:56-03:00",
+          "supports": "Documento integral, cronograma de inscrições e avaliação."
+        },
+        {
+          "title": "SMEL Luziânia — Retificação do Edital nº 101/2026 (PDF)",
+          "publication_date": "16 de dezembro de 2026",
+          "checked_at": "2026-12-18T08:08:43-03:00",
+          "supports": "Exclusão do item 21 e manutenção das demais disposições."
+        },
+        {
+          "title": "Sistema PSS da Secretaria Municipal de Educação de Luziânia — inscrição",
+          "publication_date": "página de inscrição sem data indicada",
+          "checked_at": "2026-12-18T08:06:57-03:00",
+          "supports": "Portal oficial vinculado à Secretaria para inscrição do processo seletivo."
+        }
+      ],
+      "duplicate_keys": [
+        "luziania processo seletivo professores edital 101 2026",
+        "41 vagas professor luziânia",
+        "prazo inscrição 18 dezembro luziânia"
+      ],
+      "editorial_note": "Atualização nova de oportunidade em Goiás: seleção temporária oficial da SMEL de Luziânia. O edital original é de 14/12 e a retificação de 16/12 foi conferida; inscrições encerram em 18/12. A contagem correta é 41 vagas imediatas mais 900 de cadastro reserva.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Sexta-feira às 08h: Edital SMEL 101/2026 publicado em 14/12 e retificado em 16/12; inscrições terminam em 18/12/2026. Conferido no edital e na retificação oficiais.",
+        "url": "https://dicaclara.com.br/selecao-professores-luziania-101-2026-dica-clara.html"
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado pelo parâmetro da página)",
+        "period": "Past 24 hours / últimas 24 horas",
+        "page_last_updated_visible": "2026-12-18 06:04 (hora local exibida pela página; interface informa horários no fuso local)",
+        "page_checked_at": "2026-12-18T08:04:46-03:00",
+        "page_fresh_within_24h": true,
+        "page_time_zone_note": "A página informa exibição no fuso local; o horário mostrado foi 06:04 e a consulta ocorreu às 08:04 BRT. A página estava sendo atualizada no momento da consulta e dentro de 24 horas.",
+        "page_snapshot_summary": "Página geo=BR, Brasil; janela Past 24 hours; atualização visível em 18/12 às 06:04 no fuso local da interface. Termos em alta incluem “edital receita federal” (2K+, ativo, há 1h) e “exame nacional do ensino médio (enem)” (5K+, ativo, há 22h). Google Trends representa buscas em alta, não total de pesquisas.",
+        "page_terms_reviewed": [
+          "real ávila x real madrid",
+          "selton mello",
+          "bombom",
+          "matheus mendes tempestade",
+          "pix",
+          "sbt demissões",
+          "jogo",
+          "fazenda 18",
+          "rodrigo bacellar",
+          "exame nacional do ensino médio (enem)",
+          "polícia militar",
+          "edital receita federal",
+          "arborização",
+          "2026"
+        ],
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "Trends inspirou apenas a dica de Português; a atualização de oportunidade está fundamentada exclusivamente no edital e na retificação oficiais.",
+        "rss_checked": false,
+        "rss_checked_at": null,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "A página principal estava atualizada dentro das últimas 24 horas; o RSS não foi consultado."
+      }
+    },
+    {
+      "id": "portugues-ha-ou-a-prazos-dica-clara-2026-12-18-08h",
+      "topic": "Como distinguir há (tempo decorrido) de a (prazo futuro) em avisos, datas e cronogramas",
+      "title": "“Há dois dias” ou “daqui a dois dias”? A diferença cabe num teste — Dica Clara",
+      "published_or_updated_on": "2026-12-18",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/ha-ou-a-prazos-dica-clara.html",
+      "source_urls": [
+        "https://www.normaculta.com.br/ha-ou-a-na-expressao-de-tempo/",
+        "https://educacao.uol.com.br/disciplinas/portugues/ha-a-a-e-ah-entenda-as-diferencas-de-uso.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Norma Culta — “Há ou a na expressão de tempo”, Flávia Neves",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-18T08:06:14-03:00",
+          "supports": "Há indica tempo passado/decorrido e pode ser substituído por faz; a indica tempo futuro."
+        },
+        {
+          "title": "UOL Educação — “Há, a, à e ah: entenda as diferenças de uso”, Jorge Viana de Moraes",
+          "publication_date": "a página indica atualização em 3 de abril, mas não informa o ano no trecho consultado",
+          "checked_at": "2026-12-18T08:06:13-03:00",
+          "supports": "Há é equivalente a faz quando se refere a tempo transcorrido; a preposição indica tempo futuro, como em “daqui a pouco”."
+        }
+      ],
+      "duplicate_keys": [
+        "ha ou a tempo passado futuro",
+        "ha dois dias daqui a dois dias",
+        "como escrever prazo com ha e a"
+      ],
+      "editorial_note": "Dica original de Português da rodada das 08h. O termo em alta “edital receita federal” (Google Trends Brasil, busca em alta) foi usado apenas como inspiração contextual para explicar como redigir e interpretar prazos; nenhuma informação sobre concurso da Receita Federal foi afirmada.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Sexta-feira às 08h: Edital SMEL 101/2026 publicado em 14/12 e retificado em 16/12; inscrições terminam em 18/12/2026. Conferido no edital e na retificação oficiais.",
+        "url": "https://dicaclara.com.br/selecao-professores-luziania-101-2026-dica-clara.html"
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR confirmado pelo parâmetro da página)",
+        "period": "Past 24 hours / últimas 24 horas",
+        "page_last_updated_visible": "2026-12-18 06:04 (hora local exibida pela página; interface informa horários no fuso local)",
+        "page_checked_at": "2026-12-18T08:04:46-03:00",
+        "page_fresh_within_24h": true,
+        "page_time_zone_note": "A página informa exibição no fuso local; o horário mostrado foi 06:04 e a consulta ocorreu às 08:04 BRT. A página estava sendo atualizada no momento da consulta e dentro de 24 horas.",
+        "page_snapshot_summary": "Página geo=BR, Brasil; janela Past 24 hours; atualização visível em 18/12 às 06:04 no fuso local da interface. Termos em alta incluem “edital receita federal” (2K+, ativo, há 1h) e “exame nacional do ensino médio (enem)” (5K+, ativo, há 22h). Google Trends representa buscas em alta, não total de pesquisas.",
+        "page_terms_reviewed": [
+          "real ávila x real madrid",
+          "selton mello",
+          "bombom",
+          "matheus mendes tempestade",
+          "pix",
+          "sbt demissões",
+          "jogo",
+          "fazenda 18",
+          "rodrigo bacellar",
+          "exame nacional do ensino médio (enem)",
+          "polícia militar",
+          "edital receita federal",
+          "arborização",
+          "2026"
+        ],
+        "selection": "edital receita federal",
+        "used": true,
+        "educational_link": "O termo de busca em alta sobre edital/concursos motivou uma dica de uso de há/a aplicada a frases de cronogramas e prazos; não confirma nem noticia qualquer edital da Receita Federal.",
+        "reason": "A conexão é diretamente útil a candidatos que leem editais: distinguir tempo já transcorrido (há) de prazo futuro (a). Nenhum dado sobre a Receita Federal foi inferido da tendência.",
+        "rss_checked": false,
+        "rss_checked_at": null,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "A página principal estava atualizada dentro das últimas 24 horas; o RSS não foi consultado."
+      }
+    },
     {
       "id": "portugues-proclise-palavras-negativas-dica-clara-2026-12-17-19h",
       "topic": "Palavras negativas como não, nunca e ninguém atraem o pronome oblíquo: exemplos de próclise em frases cotidianas",
