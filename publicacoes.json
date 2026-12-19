@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "items": [
+    {
+      "id": "portugues-deferido-indeferido-dica-clara-2026-12-19-08h",
+      "topic": "O significado de pedido deferido, indeferido e deferido parcialmente, com exemplo cotidiano e contraste com diferido",
+      "title": "Pedido deferido ou indeferido: o que significa cada resposta? — Dica Clara",
+      "published_or_updated_on": "2026-12-19",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/deferido-ou-indeferido-dica-clara.html",
+      "source_urls": [
+        "https://dicionario.priberam.org/deferir",
+        "https://dicionario.priberam.org/indeferir",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/deferir-dif-de-diferir/18474"
+      ],
+      "source_details": [
+        {
+          "title": "Dicionário Priberam — deferir",
+          "publication_date": "não indicada",
+          "checked_at": "2026-12-19T08:05:48-03:00",
+          "supports": "Deferir: despachar favoravelmente ou conceder o pedido."
+        },
+        {
+          "title": "Dicionário Priberam — indeferir",
+          "publication_date": "não indicada",
+          "checked_at": "2026-12-19T08:05:48-03:00",
+          "supports": "Indeferir: dar despacho contrário, não deferir ou desatender."
+        },
+        {
+          "title": "Ciberdúvidas da Língua Portuguesa — Deferir dif. de diferir",
+          "publication_date": "não indicada no texto consultado",
+          "checked_at": "2026-12-19T08:05:50-03:00",
+          "supports": "Deferir significa dar despacho favorável; diferir pode significar adiar."
+        }
+      ],
+      "duplicate_keys": [
+        "deferido indeferido",
+        "deferir indeferir",
+        "deferido parcialmente",
+        "deferir diferir"
+      ],
+      "editorial_note": "Dica inédita de Português inspirada por busca em alta relacionada a edital, sem afirmar existência de concurso específico. Cada marca usa texto e exemplos próprios.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Sábado: checagem de oportunidades em Goiás programada apenas para segunda, quarta e sexta às 08h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR na URL e Brasil selecionado na interface)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-19 08:04 (horário local exibido na interface)",
+        "page_checked_at": "2026-12-19T08:04:55-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "césar tralli",
+          "chi mcbride",
+          "classificações de bayern x werder bremen",
+          "lecce x inter",
+          "raptors x warriors",
+          "galho",
+          "guaxinim",
+          "deolane bezerra",
+          "jefté",
+          "carlo ancelotti",
+          "bb seguridade",
+          "atacante",
+          "lotofácil 3858",
+          "mauro vieira",
+          "gemini helium",
+          "andré janones",
+          "spurs x bulls",
+          "débora do batom",
+          "edital concurso público receita federal",
+          "bianca andrade",
+          "nelson rubens",
+          "doutor destino",
+          "luigi mangione",
+          "sistema de seleção unificada",
+          "celtics x jazz"
+        ],
+        "page_snapshot_summary": "A tabela exibiu 25 de 256 tendências, entre elas “edital concurso público receita federal” e “sistema de seleção unificada”. Os termos são buscas em alta, não uma lista das consultas mais pesquisadas.",
+        "selection": "edital concurso público receita federal",
+        "used": true,
+        "educational_link": "Busca por edital de concurso inspira uma explicação geral de vocabulário de decisões de inscrição e pedidos; não fundamenta notícia nem confirmação de concurso específico.",
+        "reason": "Ligação natural entre interesse por editais e a compreensão de termos usuais em decisões sobre pedidos; as acepções foram verificadas em dicionário.",
+        "rss_checked": true,
+        "rss_checked_at": "2026-12-19T08:05:26-03:00",
+        "rss_latest_pubdate": "Sat, 19 Dec 2026 02:40:00 -0800 (2026-12-19 07:40 BRT)",
+        "rss_used_as_fallback": false,
+        "rss_use_note": "RSS consultado em diagnóstico quando o horário da tabela ainda não havia sido localizado. Em seguida, confirmou-se que a página principal estava atualizada; o RSS não foi usado na seleção."
+      }
+    },
     {
       "id": "portugues-a-medida-que-na-medida-em-que-dica-clara-2026-12-18-19h",
       "topic": "Como diferenciar à medida que (proporção) de na medida em que (causa) em avisos e frases do dia a dia",
