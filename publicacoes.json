@@ -2,6 +2,88 @@
   "updated_at": "2026-12-19",
   "items": [
     {
+      "id": "portugues-prefixo-mini-minisserie-dica-clara-2026-12-19-19h",
+      "topic": "Como escrever palavras com mini em avisos e no cotidiano: minissérie, minirrádio, minicurso, mini-hotel e mini-impressora",
+      "title": "Minissérie e minicurso: como escrever palavras com mini? — Dica Clara",
+      "published_or_updated_on": "2026-12-19",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/minisserie-minicurso-prefixo-mini-dica-clara.html",
+      "source_urls": [
+        "https://www.dicio.com.br/minicurso-mini-curso-ou-mini-curso/",
+        "https://dicionario.priberam.org/miniss%C3%A9rie"
+      ],
+      "source_details": [
+        {
+          "title": "Dicio — Minicurso, mini curso ou mini-curso (Flávia Neves)",
+          "publication_date": "não indicada no artigo",
+          "checked_at": "2026-12-19T19:04:27-03:00",
+          "supports": "Escreve-se minicurso sem hífen; mini + s ou r duplica a consoante; diante de h ou da vogal i usa-se hífen. Exemplos incluem minissérie, minirrádio, mini-hotel e mini-impressora."
+        },
+        {
+          "title": "Dicionário Priberam — minissérie",
+          "publication_date": "não indicada no verbete",
+          "checked_at": "2026-12-19T19:04:31-03:00",
+          "supports": "Registra a grafia minissérie, formada por mini- e série, como série de televisão com poucos episódios."
+        }
+      ],
+      "duplicate_keys": [
+        "prefixo mini",
+        "minissérie",
+        "minicurso",
+        "mini hotel",
+        "mini mais s ou r"
+      ],
+      "editorial_note": "Dica inédita inspirada na palavra “minissérie”, registrada em alta no Trends Brasil, com textos adaptados para cada marca.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Sábado às 19h: consulta de oportunidades em Goiás ocorre apenas na rodada das 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR na URL e Brasil selecionado na interface)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-19 19:03 (horário local exibido na interface)",
+        "page_checked_at": "2026-12-19T19:03:54-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "barcelona x real sociedad",
+          "fabi oliveira",
+          "saint-pierre milizac x psg",
+          "city x hull city",
+          "roma x juventus",
+          "alerta extremo de alagamentos",
+          "barcelona",
+          "bournemouth x coventry city",
+          "milan x como",
+          "bolsa família",
+          "liverpool x tottenham",
+          "brentford x newcastle",
+          "classificações de city x hull city",
+          "rb leipzig x borussia",
+          "guaxinim",
+          "roma fc",
+          "ministro",
+          "gravidez",
+          "banco central",
+          "denzel washington",
+          "minissérie",
+          "memphis depay",
+          "lancha",
+          "raphinha",
+          "herson capri"
+        ],
+        "page_snapshot_summary": "Primeiras 25 de 349 tendências, ordenadas por relevância; “minissérie” aparecia com 10 mil+ buscas, alta de 600%, ativa, iniciada há 9 horas. São buscas em alta, não relação completa das buscas mais pesquisadas.",
+        "selection": "minissérie",
+        "used": true,
+        "educational_link": "A palavra em alta permite explicar diretamente sua grafia e a formação de palavras com mini; não fundamenta fatos sobre obras ou pessoas.",
+        "reason": "Afinidade direta entre o termo em alta e a regra ortográfica explicada, conferida em fontes lexicográficas.",
+        "rss_checked": false,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "A página principal estava atualizada dentro de 24 horas; a alternativa RSS não era necessária."
+      }
+    },
+    {
       "id": "portugues-deferido-indeferido-dica-clara-2026-12-19-08h",
       "topic": "O significado de pedido deferido, indeferido e deferido parcialmente, com exemplo cotidiano e contraste com diferido",
       "title": "Pedido deferido ou indeferido: o que significa cada resposta? — Dica Clara",
