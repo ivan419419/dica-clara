@@ -2,6 +2,94 @@
   "updated_at": "2026-12-20",
   "items": [
     {
+      "id": "portugues-adiar-prorrogar-dica-clara-2026-12-20-19h",
+      "topic": "Uso de adiar e prorrogar em avisos cotidianos, mudança de data de evento e extensão de prazo",
+      "title": "Adiar ou prorrogar: como entender cada aviso? — Dica Clara",
+      "published_or_updated_on": "2026-12-20",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/adiar-ou-prorrogar-prazos-dica-clara.html",
+      "source_urls": [
+        "https://www.aulete.com.br/adiar",
+        "https://dicionario.priberam.org/prorrogar",
+        "https://www.dicio.com.br/adiar/"
+      ],
+      "source_details": [
+        {
+          "title": "Dicionário Caldas Aulete — adiar",
+          "publication_date": "não indicada no verbete",
+          "checked_at": "2026-12-20T19:05:34-03:00",
+          "supports": "Adiar pode significar transferir um evento ou compromisso para data posterior à previamente estabelecida."
+        },
+        {
+          "title": "Dicionário Priberam — prorrogar",
+          "publication_date": "não indicada no verbete",
+          "checked_at": "2026-12-20T19:05:38-03:00",
+          "supports": "Prorrogar pode significar tornar um prazo mais longo ou fazê-lo durar além do tempo definido; registra adiar como sinônimo em uma acepção."
+        },
+        {
+          "title": "Dicio — adiar",
+          "publication_date": "não indicada no verbete",
+          "checked_at": "2026-12-20T19:05:34-03:00",
+          "supports": "Adiar é transferir algo para outro momento; o verbete também lista prorrogar entre os sinônimos, conforme o contexto."
+        }
+      ],
+      "duplicate_keys": [
+        "adiar e prorrogar",
+        "prova adiada",
+        "prazo prorrogado",
+        "mudança de data e extensão de prazo"
+      ],
+      "editorial_note": "Dica de Português distinta da pauta das 08h sobre exceção e excesso; texto e exemplos próprios para cada marca. O termo adiada, registrado no Trends, inspirou a pauta apenas linguisticamente.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Domingo às 19h: pesquisa de novas oportunidades em Goiás ocorre apenas às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR confirmado na URL e na interface)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-20 19:05 (horário local exibido na interface)",
+        "page_checked_at": "2026-12-20T19:05:13-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "la coruña x real madrid",
+          "arsenal x manchester united",
+          "al-nassr x al kholood",
+          "atalanta x napoli",
+          "real madrid",
+          "celta de vigo x atlético madrid",
+          "ciclone",
+          "stellenbosch x sundowns",
+          "castração",
+          "praia",
+          "xuxa",
+          "polícia rodoviária",
+          "nottingham forest x everton",
+          "defesa civil do rio grande do sul",
+          "manu bahtidão",
+          "igreja",
+          "latveria",
+          "onda de calor",
+          "cyberpunk 2077",
+          "ferroviária x palmeiras",
+          "joesley batista",
+          "alavés x elche",
+          "empresário",
+          "reforma tributária adiada",
+          "psv x zwolle"
+        ],
+        "page_snapshot_summary": "Primeiras 25 de 306 tendências, ordenadas por relevância. “Reforma tributária adiada” aparecia ativa, com 10 mil+ buscas, alta de 400% e início há 23 horas. Tendências são buscas em alta, não lista completa das mais pesquisadas.",
+        "selection": "reforma tributária adiada",
+        "used": true,
+        "educational_link": "O termo traz diretamente a palavra “adiada” e inspirou uma dica de interpretação de adiar e prorrogar em exemplos hipotéticos de eventos e prazos.",
+        "reason": "Afinidade lexical direta com o verbo da dica; nenhuma afirmação factual sobre a reforma tributária foi inferida da tendência.",
+        "rss_checked": false,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "A página principal estava atualizada nas últimas 24 horas; o RSS alternativo não era necessário."
+      }
+    },
+    {
       "id": "portugues-excecao-excesso-dica-clara-2026-12-20-08h",
       "topic": "Escrita de exceção e diferença entre exceção e excesso em frases do cotidiano",
       "title": "Exceção ou excessão: como escrever? Entenda também excesso — Dica Clara",
