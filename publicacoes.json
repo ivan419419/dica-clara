@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "items": [
+    {
+      "id": "portugues-excecao-excesso-dica-clara-2026-12-20-08h",
+      "topic": "Escrita de exceção e diferença entre exceção e excesso em frases do cotidiano",
+      "title": "Exceção ou excessão: como escrever? Entenda também excesso — Dica Clara",
+      "published_or_updated_on": "2026-12-20",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/excecao-ou-excessao-excesso-dica-clara.html",
+      "source_urls": [
+        "https://www.dicio.com.br/excecao-ou-excessao/",
+        "https://mundoeducacao.uol.com.br/gramatica/excecao-ou-excessao.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Dicio — Exceção ou excessão (Flávia Neves)",
+          "publication_date": "não indicada no texto consultado",
+          "checked_at": "2026-12-20T08:05:57-03:00",
+          "supports": "A grafia correta é exceção, com ç; excessão está errada. Exceção pode indicar exclusão ou desvio da regra; excesso indica exagero."
+        },
+        {
+          "title": "Mundo Educação — Exceção ou excessão?",
+          "publication_date": "não indicada no texto consultado",
+          "checked_at": "2026-12-20T08:05:57-03:00",
+          "supports": "Confirma a grafia exceção, a diferença para excesso e o uso de com exceção de no sentido de exceto."
+        }
+      ],
+      "duplicate_keys": [
+        "exceção ou excessão",
+        "exceção e excesso",
+        "grafia exceção",
+        "excesso exagero"
+      ],
+      "editorial_note": "Dica inédita de Português, distinta das duas publicações de 19/12, adaptada com texto próprio para cada marca. Pauta editorial independente, sem vinculação artificial ao Trends.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Domingo: a busca de novas oportunidades em Goiás ocorre apenas às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR, confirmado na interface)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-20 08:05 (horário local exibido na interface)",
+        "page_checked_at": "2026-12-20T08:05:40-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "barcelona x real sociedad",
+          "fabi oliveira",
+          "saint-pierre milizac x psg",
+          "city x hull city",
+          "roma x juventus",
+          "lancha",
+          "bournemouth x coventry city",
+          "nuggets x lakers",
+          "cbf tabela brasileirão 2027",
+          "gravidez",
+          "resultado da federal",
+          "igreja",
+          "denzel washington",
+          "herson capri",
+          "adiamento reforma tributária",
+          "liverpool x tottenham",
+          "eduardo corrêa fisiculturista",
+          "bills x bears",
+          "osasuna x villarreal",
+          "toyota sw4",
+          "polícia rodoviária",
+          "jorge & mateus",
+          "porteiro",
+          "mavericks x bulls",
+          "eliseu alves"
+        ],
+        "page_snapshot_summary": "Primeiras 25 de 324 tendências na tabela ordenada por relevância; buscas em alta não constituem uma lista completa das consultas mais pesquisadas.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "Nenhum dos termos examinados foi relacionado naturalmente à dica escolhida; pauta editorial independente, sem atribuição ao Trends.",
+        "rss_checked": false,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "Página principal atualizada nas últimas 24 horas; alternativa RSS desnecessária."
+      }
+    },
     {
       "id": "portugues-prefixo-mini-minisserie-dica-clara-2026-12-19-19h",
       "topic": "Como escrever palavras com mini em avisos e no cotidiano: minissérie, minirrádio, minicurso, mini-hotel e mini-impressora",
@@ -356,7 +437,14 @@
         "rss_checked_at": null,
         "rss_used_as_fallback": false,
         "rss_use_note": "A página principal estava atualizada dentro das últimas 24 horas; o RSS não foi consultado."
-      }
+      },
+      "maintenance": [
+        {
+          "updated_on": "2026-12-20",
+          "change": "Referências relativas a “hoje/último dia” substituídas pela data original do edital e por orientação para verificar eventuais alterações na fonte oficial.",
+          "source": "Edital e retificação consultados na publicação original de 18/12/2026; tentativa de acesso à página oficial em 20/12/2026 sem conteúdo extraível. Não se afirma ausência de prorrogação."
+        }
+      ]
     },
     {
       "id": "portugues-ha-ou-a-prazos-dica-clara-2026-12-18-08h",
