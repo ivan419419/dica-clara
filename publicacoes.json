@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-27",
   "items": [
+    {
+      "id": "portugues-a-gente-agente-dica-clara-2026-12-26-19h",
+      "topic": "Diferença entre a gente (forma de dizer nós, com verbo no singular) e agente (pessoa que faz algo ou exerce uma função), com exemplos do cotidiano",
+      "title": "A gente ou agente? Uma dica rápida para não confundir — Dica Clara",
+      "published_or_updated_on": "2026-12-27",
+      "publication_slot": "19:00 America/Sao_Paulo (rodada de 2026-12-26; publicada com atraso em 2026-12-27)",
+      "url": "https://dicaclara.com.br/a-gente-ou-agente-dica-clara.html",
+      "source_urls": [
+        "https://www.dicio.com.br/agente-ou-a-gente/",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-gente-nao-e-agente/494"
+      ],
+      "source_details": [
+        {
+          "title": "Dicio — Agente ou a gente",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-27T00:32:04-03:00",
+          "supports": "A gente, separado, equivale a nós e usa verbo na terceira pessoa do singular; agente, junto, nomeia pessoa que faz algo ou exerce função e mantém a mesma forma no masculino e no feminino."
+        },
+        {
+          "title": "Ciberdúvidas da Língua Portuguesa — A gente não é agente",
+          "publication_date": "não indicada no texto consultado",
+          "checked_at": "2026-12-27T00:32:04-03:00",
+          "supports": "Distingue os significados homófonos de a gente e agente e assinala a concordância singular de a gente."
+        }
+      ],
+      "duplicate_keys": [
+        "a gente ou agente",
+        "a gente verbo no singular",
+        "agente quem atua",
+        "a gente nós agente junto separado"
+      ],
+      "editorial_note": "Dica original e cotidiana para a Dica Clara, com exemplos próprios de comunicação e trabalho; não reproduz o texto do Pense Concurso. A pauta segue o planejamento editorial, sem vínculo forçado com o Trends.",
+      "actual_publication_date_note": "Publicação executada em 2026-12-27 para cumprir, com atraso após a confirmação necessária, a rodada prevista para 2026-12-26 às 19h.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Rodada de sábado às 19h: a checagem de novas oportunidades em Goiás é feita às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR na URL; a interface mostrou Brazil)",
+        "period": "Past 24 hours / últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08 09:18 (horário exibido pela interface)",
+        "page_checked_at": "2026-12-27T00:31:01-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_snapshot_summary": "A página confirmou Brazil · Past 24 hours, mas o cabeçalho exibiu Trends · 12/8/26, 9:18 AM; esse snapshot estava desatualizado e nenhum termo dele foi tratado como atual.",
+        "rss_checked_at": "2026-12-27T00:31:14-03:00",
+        "rss_latest_pubdate": "Sat, 26 Dec 2026 19:10:00 -0800 (2026-12-27 00:10 BRT)",
+        "rss_fresh_within_24h": true,
+        "rss_terms_reviewed": [
+          "chicago bulls",
+          "caleb wilson",
+          "clippers x grizzlies",
+          "chicago bulls x detroit pistons",
+          "previsão do tempo santos",
+          "previsão do tempo praia grande",
+          "cartaginés x alajuelense",
+          "devin booker",
+          "elizabeth debicki",
+          "segurança pública"
+        ],
+        "rss_used_as_fallback": true,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava desatualizada; o RSS alternativo geo=BR tinha item mais recente às 00:10 BRT, dentro das últimas 24 horas. Nenhum dos termos recentes examinados tinha relação natural com a diferença entre a gente e agente ou com a dica de concordância. A pauta segue o planejamento editorial, sem atribuição ao Trends. O Trends mostra buscas em alta, não uma lista completa das consultas mais pesquisadas.",
+        "rss_use_note": "RSS consultado como alternativa porque a página principal mostrava atualização de 08/12/2026. O item mais recente do feed, de 27/12 às 00:10 BRT, estava atualizado no momento da consulta."
+      }
+    },
     {
       "id": "portugues-adiar-prorrogar-dica-clara-2026-12-20-19h",
       "topic": "Uso de adiar e prorrogar em avisos cotidianos, mudança de data de evento e extensão de prazo",
