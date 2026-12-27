@@ -2,6 +2,65 @@
   "updated_at": "2026-12-27",
   "items": [
     {
+      "id": "portugues-por-ora-por-hora-dica-clara-2026-12-27-08h",
+      "topic": "Diferença entre por ora (por enquanto) e por hora (a cada hora ou medida por hora), com exemplos cotidianos de comunicação",
+      "title": "Por ora ou por hora? Não é tudo a mesma coisa — Dica Clara",
+      "published_or_updated_on": "2026-12-27",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/por-ora-ou-por-hora-dica-clara.html",
+      "source_urls": [
+        "https://www.dicio.com.br/por-hora-ou-por-ora/",
+        "https://mundoeducacao.uol.com.br/gramatica/por-ora-por-hora.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Dicio — Por hora ou por ora",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-27T08:03:19-03:00",
+          "supports": "Por hora indica algo a cada hora ou uma taxa por hora; por ora equivale a por enquanto, por agora ou neste momento."
+        },
+        {
+          "title": "Mundo Educação — Por ora e por hora",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-27T08:03:20-03:00",
+          "supports": "Distingue por ora, com sentido de por agora/por enquanto, de por hora, referente a cada sessenta minutos."
+        }
+      ],
+      "duplicate_keys": [
+        "por ora ou por hora",
+        "por ora por enquanto",
+        "por hora a cada sessenta minutos",
+        "ora sem h hora com h"
+      ],
+      "editorial_note": "Dica inédita de comunicação para a Dica Clara, com teste de substituição e exemplos cotidianos próprios. Pauta do planejamento editorial, não associada ao Trends desatualizado.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Domingo: a checagem de novas oportunidades em Goiás é feita às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR na URL; a interface mostrou Brazil)",
+        "period": "Brazil · Past 24 hours / últimas 24 horas",
+        "page_last_updated_visible": "2026-12-08 09:18 (horário local exibido pela interface)",
+        "page_checked_at": "2026-12-27T08:02:54-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_snapshot_summary": "A página confirmou Brazil · Past 24 hours, mas a atualização visível era de 08/12/2026 às 09:18; o snapshot estava fora das últimas 24 horas e seus termos não foram tratados como atuais.",
+        "rss_checked_at": "2026-12-27T08:02:54-03:00",
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800 (2026-12-09 10:00 BRT)",
+        "rss_fresh_within_24h": false,
+        "rss_terms_reviewed": [],
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava desatualizada e o RSS alternativo também: o item mais recente do feed era de 09/12/2026 às 10:00 BRT. Nenhum termo foi tratado como tendência atual; a dica segue o planejamento editorial e não é atribuída ao Trends. O Google Trends mostra buscas em alta, não uma lista completa das consultas mais pesquisadas.",
+        "rss_use_note": "RSS consultado como alternativa e não usado porque o item mais recente estava fora da janela de 24 horas."
+      }
+    },
+    {
       "id": "portugues-a-gente-agente-dica-clara-2026-12-26-19h",
       "topic": "Diferença entre a gente (forma de dizer nós, com verbo no singular) e agente (pessoa que faz algo ou exerce uma função), com exemplos do cotidiano",
       "title": "A gente ou agente? Uma dica rápida para não confundir — Dica Clara",
