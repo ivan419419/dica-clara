@@ -2,6 +2,72 @@
   "updated_at": "2026-12-27",
   "items": [
     {
+      "id": "portugues-mandado-mandato-dica-clara-2026-12-27-19h",
+      "topic": "Uso de mandado para ordem e mandato para autorização/representação ou período de cargo, com exemplos cotidianos de leitura de comunicados e notícias",
+      "title": "Mandado ou mandato: pense em ordem ou autorização — Dica Clara",
+      "published_or_updated_on": "2026-12-27",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/mandado-ou-mandato-dica-clara.html",
+      "source_urls": [
+        "https://www.dicio.com.br/mandado-ou-mandato/",
+        "https://brasilescola.uol.com.br/gramatica/mandado-ou-mandato.htm",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/mandato-e-mandado/694"
+      ],
+      "source_details": [
+        {
+          "title": "Dicio — Mandado ou mandato",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-27T19:04:05-03:00",
+          "supports": "Mandado é ordem judicial/administrativa; mandato é delegação de poderes, autorização ou período de cargo político. O artigo registra que alguns dicionários admitem acepções parcialmente sobrepostas."
+        },
+        {
+          "title": "Brasil Escola — Mandado ou mandato?",
+          "publication_date": "2026 (ano indicado na referência consultada)",
+          "checked_at": "2026-12-27T19:04:06-03:00",
+          "supports": "Mandado designa ordem judicial ou administrativa; mandato, autorização/delegação e, em política, o período de representação."
+        },
+        {
+          "title": "Ciberdúvidas — Mandato e mandado",
+          "publication_date": "não indicada no texto consultado",
+          "checked_at": "2026-12-27T19:04:06-03:00",
+          "supports": "Distingue mandado como ordem de mandato como autorização ou delegação de funções."
+        }
+      ],
+      "duplicate_keys": [
+        "mandado ou mandato",
+        "mandado ordem judicial",
+        "mandato autorização ou representação",
+        "mandato tempo no cargo"
+      ],
+      "editorial_note": "Dica original de comunicação para a Dica Clara: exemplos de edital, comunicado, procuração e representação política, com texto e enfoque próprios. A pauta segue o planejamento editorial, sem vínculo forçado com o Trends.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "A checagem de informação oficial nova sobre oportunidades em Goiás ocorre às 08h de segunda, quarta e sexta; esta rodada é de domingo às 19h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; interface exibiu Brazil)",
+        "period": "Brazil · Past 24 hours",
+        "page_last_updated_visible": "2026-12-08 09:18 AM (horário local da interface)",
+        "page_checked_at": "2026-12-27T19:03:12-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_snapshot_summary": "A interface mostrou Brazil · Past 24 hours, mas a última atualização visível era de 08/12/2026 às 09:18; o snapshot estava desatualizado e seus termos não foram tratados como atuais.",
+        "rss_checked_at": "2026-12-27T19:03:12-03:00",
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800 (2026-12-09 10:00 BRT)",
+        "rss_fresh_within_24h": false,
+        "rss_terms_reviewed": [],
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava desatualizada e o RSS também: o item mais recente do feed era de 09/12/2026 às 10:00 BRT. Nenhum termo foi tratado como tendência atual ou usado para definir a pauta; a dica segue o planejamento editorial. O Google Trends mostra buscas em alta, não uma lista completa das consultas mais pesquisadas.",
+        "rss_use_note": "RSS consultado como alternativa e não usado porque o item mais recente estava fora da janela de 24 horas."
+      }
+    },
+    {
       "id": "portugues-por-ora-por-hora-dica-clara-2026-12-27-08h",
       "topic": "Diferença entre por ora (por enquanto) e por hora (a cada hora ou medida por hora), com exemplos cotidianos de comunicação",
       "title": "Por ora ou por hora? Não é tudo a mesma coisa — Dica Clara",
