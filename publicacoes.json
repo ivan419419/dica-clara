@@ -1,6 +1,168 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "items": [
+    {
+      "id": "portugues-virgula-oracoes-adjetivas-dica-clara-2026-12-28-08h",
+      "topic": "Como as vírgulas nas orações adjetivas mudam a leitura de um aviso: a oração restritiva seleciona apenas parte do grupo; a explicativa comenta o conjunto já identificado",
+      "title": "Uma vírgula, duas leituras: quem recebe o aviso? — Dica Clara",
+      "published_or_updated_on": "2026-12-28",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/virgula-muda-sentido-dica-clara.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/a-virgula-nas-relativas/5084",
+        "https://concursos.estrategia.com/portal/oracoes-adjetivas-explicativas-x-restritivas/"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — A vírgula nas relativas",
+          "publication_date": "não indicada no texto consultado",
+          "checked_at": "2026-12-28T08:06:00-03:00",
+          "supports": "A relativa restritiva delimita o antecedente e não se separa por vírgulas; a explicativa acrescenta informação e fica entre duas vírgulas."
+        },
+        {
+          "title": "Estratégia Concursos — Orações adjetivas: explicativas x restritivas",
+          "publication_date": "28 de agosto de 2019",
+          "checked_at": "2026-12-28T08:07:00-03:00",
+          "supports": "Explica a diferença entre as orações adjetivas e como a pontuação altera o alcance do referente."
+        }
+      ],
+      "duplicate_keys": [
+        "vírgula em orações relativas restritivas e explicativas",
+        "restritiva seleciona parte do grupo",
+        "explicativa comenta referente já identificado",
+        "pontuação muda a leitura do aviso"
+      ],
+      "editorial_note": "Dica original de comunicação para a Dica Clara, com exemplo de aviso e foco em perceber quem está incluído na frase. O texto e os exemplos diferem da adaptação do Pense Concurso. A página do Trends estava desatualizada; o RSS estava atualizado, mas nenhum termo tinha afinidade natural com a pauta.",
+      "opportunity_update": {
+        "checked": true,
+        "published": false,
+        "reason": "A checagem desta segunda às 08h encontrou a nova seleção oficial da UFG, registrada em item de oportunidade separado nesta mesma rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; interface exibiu Brazil)",
+        "period": "Brazil · Past 24 hours",
+        "page_last_updated_visible": "2026-12-08 09:18 AM (horário local da interface)",
+        "page_checked_at": "2026-12-28T08:03:00-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_snapshot_summary": "A interface confirmou Brazil · Past 24 hours, mas indicava última atualização visível em 08/12/2026 às 09:18; o snapshot estava desatualizado e seus termos não foram tratados como atuais.",
+        "rss_checked_at": "2026-12-28T08:03:00-03:00",
+        "rss_latest_pubdate": "Mon, 28 Dec 2026 02:30:00 -0800 (2026-12-28 07:30 BRT)",
+        "rss_fresh_within_24h": true,
+        "rss_terms_reviewed": [
+          "usa cuba",
+          "ana castela",
+          "epstein",
+          "g1 notícias",
+          "previsao do tempo rio de janeiro",
+          "adson jogador",
+          "globo.com",
+          "luana piovani",
+          "sheikh hasina",
+          "estadao"
+        ],
+        "rss_used_as_fallback": true,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página do Trends estava desatualizada; o RSS foi consultado como alternativa e estava atualizado às 07:30 BRT. Nenhum dos termos recentes tinha vínculo natural com a pauta de pontuação e orações adjetivas; a dica seguiu o planejamento editorial, sem associação forçada. Trends representa buscas em alta, não o total das consultas mais pesquisadas.",
+        "rss_use_note": "RSS usado como alternativa de checagem porque o snapshot da página estava desatualizado; feed dentro da janela de 24 horas, mas sem termo pertinente para a pauta."
+      }
+    },
+    {
+      "id": "oportunidade-ufg-professor-substituto-historia-moderna-dica-clara-2026-12-28-08h",
+      "topic": "UFG — Processo Seletivo Simplificado para Professor Substituto em História Moderna e das Américas, Edital 35/2026: uma vaga listada para a área, 40h, inscrições de 21/12/2026 a 06/01/2027 às 14h; seleção por prova didática",
+      "title": "Seleção UFG para professor de História Moderna e das Américas — Dica Clara",
+      "published_or_updated_on": "2026-12-28",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/ufg-professor-substituto-historia-dica-clara.html",
+      "source_urls": [
+        "https://historia.ufg.br/n/207160-faculdade-de-historia-ufg-abre-processo-seletivo-para-professor-substituto-na-area-de-historia-moderna-e-das-americas",
+        "https://files.cercomp.ufg.br/sisconcurso/INFORMACOES/3604/30970/301_20261207_1796654265.pdf",
+        "https://files.cercomp.ufg.br/sisconcurso/INFORMACOES/3602/Normas_Complementares_America_Moderna_assinado.pdf",
+        "https://files.cercomp.ufg.br/sisconcurso/INFORMACOES/3602/Cronograma_Moderna___America_assinado.pdf",
+        "https://web.ufg.br/sisconcurso-candidato/#/"
+      ],
+      "source_details": [
+        {
+          "title": "Faculdade de História/UFG — seleção para professor substituto em História Moderna e das Américas",
+          "publication_date": "22 de dezembro de 2026, 11:13; atualização às 11:37",
+          "checked_at": "2026-12-28T08:10:00-03:00",
+          "supports": "Anúncio oficial, período de inscrição até 06/01/2027 às 14h, área da seleção e acesso ao SISCONCURSO."
+        },
+        {
+          "title": "UFG — Edital específico nº 35/2026",
+          "publication_date": "7 de dezembro de 2026",
+          "checked_at": "2026-12-28T08:10:00-03:00",
+          "supports": "Quadro com uma vaga listada para a área, 40h, Câmpus Região Metropolitana de Goiânia, classe Adjunto, requisito de graduação e doutorado em História, remuneração indicada de R$ 8.340,33 e taxa de R$ 50."
+        },
+        {
+          "title": "UFG — Normas Complementares, História Moderna e das Américas",
+          "publication_date": "não indicada no PDF consultado",
+          "checked_at": "2026-12-28T08:10:00-03:00",
+          "supports": "Seleção por prova didática de 40–50 minutos sobre um entre dez pontos; nota final mínima 7,0."
+        },
+        {
+          "title": "UFG — Cronograma, História Moderna e das Américas",
+          "publication_date": "não indicada no PDF consultado",
+          "checked_at": "2026-12-28T08:10:00-03:00",
+          "supports": "Instalação e sorteio em 03/02/2027, 08:00–08:30, Sala 29 do Prédio Humanidades I; prova didática em 04/02/2027 às 08:40 na mesma sala; resultado preliminar previsto para 05/02 no SISCONCURSO."
+        },
+        {
+          "title": "UFG — SISCONCURSO",
+          "publication_date": "página do sistema sem data indicada",
+          "checked_at": "2026-12-28T08:10:00-03:00",
+          "supports": "Sistema oficial para candidatura e consulta de atualizações do processo seletivo."
+        }
+      ],
+      "duplicate_keys": [
+        "UFG edital 35 2026 professor substituto história moderna américas",
+        "uma vaga história moderna e das américas UFG",
+        "inscrição UFG professor substituto até 6 janeiro 2027",
+        "prova didática UFG História Moderna fevereiro 2027"
+      ],
+      "editorial_note": "Novidade oficial publicada pela Faculdade de História/UFG em 22/12/2026, posterior à última checagem de 18/12. O edital específico, as normas complementares e o cronograma oficiais foram conferidos; a página orienta acompanhar eventuais atualizações no SISCONCURSO.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Segunda-feira às 08h: anúncio oficial da Faculdade de História/UFG publicado em 22/12/2026, posterior à checagem de 18/12. Edital, normas complementares e cronograma confirmam prazo e etapas.",
+        "url": "https://dicaclara.com.br/ufg-professor-substituto-historia-dica-clara.html"
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; interface exibiu Brazil)",
+        "period": "Brazil · Past 24 hours",
+        "page_last_updated_visible": "2026-12-08 09:18 AM (horário local da interface)",
+        "page_checked_at": "2026-12-28T08:03:00-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_snapshot_summary": "A interface confirmou Brazil · Past 24 hours, mas indicava última atualização visível em 08/12/2026 às 09:18; o snapshot estava desatualizado e seus termos não foram tratados como atuais.",
+        "rss_checked_at": "2026-12-28T08:03:00-03:00",
+        "rss_latest_pubdate": "Mon, 28 Dec 2026 02:30:00 -0800 (2026-12-28 07:30 BRT)",
+        "rss_fresh_within_24h": true,
+        "rss_terms_reviewed": [
+          "usa cuba",
+          "ana castela",
+          "epstein",
+          "g1 notícias",
+          "previsao do tempo rio de janeiro",
+          "adson jogador",
+          "globo.com",
+          "luana piovani",
+          "sheikh hasina",
+          "estadao"
+        ],
+        "rss_used_as_fallback": true,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página do Trends estava desatualizada; o RSS foi consultado como alternativa e estava atualizado às 07:30 BRT. Nenhum dos termos recentes tinha vínculo natural com a pauta de pontuação e orações adjetivas; a dica seguiu o planejamento editorial, sem associação forçada. Trends representa buscas em alta, não o total das consultas mais pesquisadas.",
+        "rss_use_note": "RSS usado como alternativa de checagem porque o snapshot da página estava desatualizado; feed dentro da janela de 24 horas, mas sem termo pertinente para a pauta."
+      }
+    },
     {
       "id": "portugues-mandado-mandato-dica-clara-2026-12-27-19h",
       "topic": "Uso de mandado para ordem e mandato para autorização/representação ou período de cargo, com exemplos cotidianos de leitura de comunicados e notícias",
