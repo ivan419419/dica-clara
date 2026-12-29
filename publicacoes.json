@@ -2,6 +2,74 @@
   "updated_at": "2026-12-29",
   "items": [
     {
+      "id": "portugues-fazer-tempo-decorrido-dica-clara-2026-12-29-19h",
+      "topic": "Concordância do verbo fazer ao indicar tempo decorrido: faz dois anos e vai fazer três meses ficam no singular; contraste com fazer como verbo de ação em as crianças fazem desenhos",
+      "title": "Faz dois anos ou fazem dois anos? A concordância depende do sentido — Dica Clara",
+      "published_or_updated_on": "2026-12-29",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/faz-dois-anos-fazer-impessoal-dica-clara.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/fazer-para-exprimir-o-estado-do-tempo/22335",
+        "https://educacao.uol.com.br/noticias/2026/09/29/faz-ou-fazem-duas-horas-veja-quando-usar-cada-forma.ghtm"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — Fazer para exprimir o estado do tempo",
+          "publication_date": "não indicada no registro editorial",
+          "checked_at": "2026-12-29T19:05:55-03:00",
+          "supports": "Referência gratuita indicada e conferida para a construção da explicação sobre fazer em expressões de tempo decorrido."
+        },
+        {
+          "title": "UOL Educação — Faz ou fazem duas horas? Veja quando usar cada forma",
+          "publication_date": "2026-09-29",
+          "checked_at": "2026-12-29T19:05:56-03:00",
+          "supports": "Referência gratuita indicada e conferida para a concordância de fazer em expressões de tempo decorrido."
+        }
+      ],
+      "duplicate_keys": [
+        "fazer impessoal para indicar tempo decorrido",
+        "faz dois anos",
+        "vai fazer dois anos",
+        "fazem duas horas ou faz duas horas",
+        "fazer concordância singular com tempo decorrido",
+        "as crianças fazem desenhos contraste com fazer impessoal"
+      ],
+      "editorial_note": "Dica inédita, com redação independente e exemplos cotidianos sobre a impessoalidade de fazer em tempo decorrido, o auxiliar no singular e o contraste com fazer como verbo de ação. Inclui exercício com resposta. Pautas próximas no catálogo sobre há/a e há cerca de não tratam desta concordância. Nenhuma tendência foi associada artificialmente.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Terça-feira: a checagem de oportunidades em Goiás ocorre às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; página principal exibiu Brasil)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-29 19:06 (horário local da interface)",
+        "page_checked_at": "2026-12-29T19:06:16-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "everton x city",
+          "spurs x brighton",
+          "influenciador",
+          "tempestade geomagnética",
+          "renda familiar",
+          "aposentadoria"
+        ],
+        "page_snapshot_summary": "Página principal recarregada em Brasil, período últimas 24 horas, ordenação por relevância; consulta às 19:06 de 29/12/2026. Entre os termos examinados estavam everton x city, spurs x brighton, influenciador, tempestade geomagnética, renda familiar e aposentadoria. Nenhum tinha afinidade espontânea com a pauta gramatical escolhida.",
+        "rss_checked_at": "2026-12-29T19:05-03:00",
+        "rss_latest_pubdate": "2026-12-09 10:00 BRT",
+        "rss_fresh_within_24h": false,
+        "rss_terms_reviewed": [],
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal atualizada foi consultada, mas não havia afinidade espontânea entre os termos em alta e a concordância do verbo fazer indicando tempo decorrido; a pauta foi mantida sem vínculo forçado. O RSS estava obsoleto e não foi usado como evidência de tendências atuais.",
+        "rss_use_note": "RSS obsoleto; item mais recente de 09/12/2026 às 10:00 BRT, fora da janela consultada. Não usado como tendências atuais."
+      }
+    },
+    {
       "id": "portugues-por-por-dica-clara-2026-12-29-08h",
       "topic": "Como distinguir pôr, verbo que significa colocar, de por, preposição usada para indicar meio, percurso ou duração; exemplos cotidianos",
       "title": "Pôr ou por? Quando o circunflexo faz diferença — Dica Clara",
