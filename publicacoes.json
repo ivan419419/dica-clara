@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "items": [
+    {
+      "id": "portugues-por-por-dica-clara-2026-12-29-08h",
+      "topic": "Como distinguir pôr, verbo que significa colocar, de por, preposição usada para indicar meio, percurso ou duração; exemplos cotidianos",
+      "title": "Pôr ou por? Quando o circunflexo faz diferença — Dica Clara",
+      "published_or_updated_on": "2026-12-29",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/por-ou-por-dica-clara.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/por-por",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/por-e-seus-derivados-contrapor-dispor-depor-compor-etc/15652"
+      ],
+      "source_details": [
+        {
+          "title": "Senado Federal — Manual de Comunicação: Pôr/por",
+          "publication_date": "não indicada no verbete consultado",
+          "checked_at": "2026-12-29T08:05:13-03:00",
+          "supports": "O verbo pôr leva acento circunflexo para se diferenciar da preposição por; a regra não mudou com o Acordo Ortográfico."
+        },
+        {
+          "title": "Ciberdúvidas — Pôr e seus derivados",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2026-12-29T08:05:15-03:00",
+          "supports": "Confirma o acento obrigatório em pôr para distinguir a preposição por e informa que infinitivos derivados, como compor, depor e dispor, não levam acento."
+        }
+      ],
+      "duplicate_keys": [
+        "pôr ou por em avisos",
+        "pôr significa colocar",
+        "por como meio ou duração",
+        "circunflexo no verbo pôr"
+      ],
+      "editorial_note": "Dica de Português da Dica Clara com exemplos de chave, mensagem e recado, além de um teste rápido da Sofia. Título, introdução e exemplos diferem da versão do Pense Concurso. Nenhuma tendência foi usada.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Terça-feira: a checagem de oportunidades em Goiás ocorre às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (interface exibiu Brasil)",
+        "period": "Últimas 24 horas",
+        "page_last_updated_visible": "2026-12-29 08:03 (horário local da interface)",
+        "page_checked_at": "2026-12-29T08:03:42-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "influenciador",
+          "ana gabriela amato",
+          "la niña brasil 2027",
+          "goiás",
+          "surto",
+          "suns x warriors",
+          "drica moraes",
+          "volkswagen encerra fabricação de carros",
+          "veículo",
+          "taiwan",
+          "willy negreiros",
+          "notícia",
+          "rockstar games",
+          "doença",
+          "celtics x cavaliers",
+          "lotofacil 3865",
+          "monica rossetti",
+          "porto x nacional",
+          "boots southerland",
+          "daniel silveira",
+          "nuggets x timberwolves",
+          "kit harington harry potter",
+          "cartoon network e nickelodeon",
+          "brandon williams",
+          "br-290"
+        ],
+        "page_snapshot_summary": "Interface em Brasil e período últimas 24 horas; o cabeçalho mostrava 29/12/2026 às 08:03. Foram revisadas as primeiras 25 de 216 tendências; tendências são buscas em alta, não uma lista completa das pesquisas mais feitas.",
+        "rss_checked_at": "2026-12-29T08:03:24-03:00",
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800 (2026-12-09 10:00 BRT)",
+        "rss_fresh_within_24h": false,
+        "rss_terms_reviewed": [
+          "zaporizhzhya",
+          "fatec",
+          "felipe martins",
+          "caneta azul",
+          "reds"
+        ],
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava atualizada, mas nenhuma das tendências examinadas tinha ligação natural com a distinção entre o verbo pôr e a preposição por; nenhuma foi usada. O termo “goiás” também não foi associado à regra por falta de relação educativa específica.",
+        "rss_use_note": "RSS consultado como alternativa, mas o item mais recente era de 09/12/2026 às 10:00 BRT, fora da janela de 24 horas; não foi usado."
+      }
+    },
     {
       "id": "portugues-crase-horarios-dica-clara-2026-12-28-19h",
       "topic": "Como escrever horários em avisos do cotidiano: crase em às 8h, sem crase em para as 8h e entre as 8h e as 12h",
