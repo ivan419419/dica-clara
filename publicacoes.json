@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "items": [
+    {
+      "id": "portugues-ano-novo-grafia-dica-clara-2026-12-30-08h",
+      "topic": "Diferenças de sentido e grafia entre Ano-Novo (nome da celebração), ano-novo (ano entrante ou 1º de janeiro) e ano novo (substantivo + adjetivo), com exemplos cotidianos e exercício resolvido",
+      "title": "Ano-Novo, ano-novo ou ano novo? O contexto dá a pista — Dica Clara",
+      "published_or_updated_on": "2026-12-30",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/ano-novo-ano-novo-ou-ano-novo-dica-clara.html",
+      "source_urls": [
+        "https://www.academia.org.br/artigos/ano-novo-e-outras-questoes",
+        "https://www.dicio.com.br/ano-novo-ano-novo-ou-ano-novo/",
+        "https://trends.google.com/trending?geo=BR&hl=pt-BR"
+      ],
+      "source_details": [
+        {
+          "title": "Academia Brasileira de Letras — Evanildo Bechara, “Ano-Novo e outras questões”",
+          "publication_date": "2 de janeiro de 2011 (O Dia/RJ, conforme a página da ABL)",
+          "checked_at": "2026-12-30T08:04:10-03:00",
+          "supports": "Apresenta Ano-Novo em usos relacionados ao ano entrante e à passagem para o novo ano e contrasta o composto hifenizado com o grupo sintático sem hífen, como em “um ano novo de esperanças”."
+        },
+        {
+          "title": "Dicio — “Ano-Novo, ano-novo ou ano novo”",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-30T08:04:12-03:00",
+          "supports": "Distingue Ano-Novo como nome da festividade, ano-novo para o ano que começa ou o primeiro dia, e ano novo como sequência de substantivo e adjetivo; traz exemplos de votos."
+        }
+      ],
+      "duplicate_keys": [
+        "Ano-Novo como nome da festa de passagem de ano",
+        "ano-novo ano entrante",
+        "ano-novo primeiro dia do ano",
+        "ano novo como substantivo e adjetivo",
+        "Feliz ano novo saudação"
+      ],
+      "editorial_note": "Dica original em português do Brasil, com exemplos cotidianos próprios e exercício resolvido. Explica o papel do hífen e da inicial maiúscula por contexto, sem reduzir o composto ao nome da festa e sem condenar universalmente “Feliz ano novo”. A redação não reproduz as referências.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "A checagem oficial desta rodada confirmou uma oportunidade distinta no IFG Câmpus Formosa: o Edital 26/2026 foi publicado em 18/12 e a página oficial lista o resultado dos pedidos de isenção em 28/12. Esse resultado trata apenas da isenção da taxa; não é classificação nem resultado final. Com a UFG já registrada nesta semana, a publicação do IFG eleva o total semanal a duas oportunidades, dentro do limite de três.",
+        "url": "https://dicaclara.com.br/ifg-formosa-professor-substituto-edital-26-2026.html",
+        "reference_urls": [
+          "https://selecao.ifg.edu.br/intranet/publico/selecao/site/selecao2.php?codigo=3016&situacao=A&tipo=substituto",
+          "https://selecao.ifg.edu.br/downloads/cod3016/edital_26_2026_3016.pdf",
+          "https://selecao.ifg.edu.br/downloads/cod3016/retificacao_1_edital_26_2026_3016.pdf",
+          "https://selecao.ifg.edu.br/downloads/cod3016/resultado_isencao_taxa_3016.pdf",
+          "https://www.ifg.edu.br/editais-pesquisa-e-pos-graduacao/158-ifg/campus/formosa/noticias-campus-formosa/49105-campus-formosa-abre-selecao-para-contratacao-de-cinco-professores-substitutos"
+        ]
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR&hl=pt-BR",
+        "region": "Brasil (geo=BR; interface exibiu Brasil)",
+        "period": "Últimas 24 horas",
+        "sort": "Por relevância",
+        "page_last_updated_visible": "2026-12-30 08:04 (horário local da interface)",
+        "page_checked_at": "2026-12-30T08:04:00-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "ano-novo"
+        ],
+        "page_snapshot_summary": "Consulta indicada para Brasil, últimas 24 horas, ordenação por relevância. O termo observado “ano-novo” estava em alta; a afinidade com a dica é ortográfica e educativa, sem inferir notícia ou causa.",
+        "selection": "ano-novo",
+        "used": true,
+        "educational_link": "O termo em alta é diretamente a grafia de um dos usos explicados pela dica; associação natural de ortografia, sem atribuição a notícia ou evento.",
+        "reason": "Ligação direta entre o termo “ano-novo” observado em alta e a distinção gramatical que a publicação explica; nenhuma notícia ou causa foi inferida.",
+        "rss_checked": false,
+        "rss_used_as_fallback": false,
+        "rss_use_note": "A página principal foi a fonte da consulta; o RSS não foi usado."
+      }
+    },
+    {
+      "id": "oportunidade-ifg-formosa-professor-substituto-edital-26-2026-dica-clara-2026-12-30-08h",
+      "topic": "IFG Câmpus Formosa — Edital 26/2026, seleção simplificada para cinco professores substitutos temporários: Engenharia Civil, Artes/Artes Visuais, Educação, Ciência da Computação/Metodologia e Técnicas da Computação e Matemática. Inscrições 23/12/2026 a 01/02/2027; resultado dos pedidos de isenção publicado em 28/12/2026.",
+      "title": "IFG Formosa seleciona cinco professores substitutos; inscrições até 1º de fevereiro — Dica Clara",
+      "published_or_updated_on": "2026-12-30",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/ifg-formosa-professor-substituto-edital-26-2026.html",
+      "source_urls": [
+        "https://selecao.ifg.edu.br/intranet/publico/selecao/site/selecao2.php?codigo=3016&situacao=A&tipo=substituto",
+        "https://selecao.ifg.edu.br/downloads/cod3016/edital_26_2026_3016.pdf",
+        "https://selecao.ifg.edu.br/downloads/cod3016/retificacao_1_edital_26_2026_3016.pdf",
+        "https://selecao.ifg.edu.br/downloads/cod3016/resultado_isencao_taxa_3016.pdf",
+        "https://www.ifg.edu.br/editais-pesquisa-e-pos-graduacao/158-ifg/campus/formosa/noticias-campus-formosa/49105-campus-formosa-abre-selecao-para-contratacao-de-cinco-professores-substitutos"
+      ],
+      "source_details": [
+        {
+          "title": "IFG — página oficial do Processo Seletivo 3016",
+          "publication_date": "página consultada em 30/12/2026; lista resultado de isenção datado de 28/12/2026",
+          "checked_at": "2026-12-30T08:10:00-03:00",
+          "supports": "Situação da seleção, link de inscrição e publicações oficiais; confirma que em 28/12 foi publicado o resultado dos pedidos de isenção da taxa, etapa distinta de classificação ou resultado final."
+        },
+        {
+          "title": "IFG — Edital Câmpus Formosa nº 26/2026",
+          "publication_date": "18 de dezembro de 2026",
+          "checked_at": "2026-12-30T08:10:00-03:00",
+          "supports": "Cinco vagas, requisitos mínimos por área, lotação no Câmpus Formosa, jornadas, taxa e prazos de inscrição e envio de documentos, provas, etapas e cronograma previsto."
+        },
+        {
+          "title": "IFG — Retificação nº 1 do Edital 26/2026",
+          "publication_date": "21 de dezembro de 2026",
+          "checked_at": "2026-12-30T08:10:00-03:00",
+          "supports": "Quadro retificado de distribuição das vagas: Educação passa a contar com a vaga reservada a PcD; a vaga de Computação é reservada a candidato negro."
+        },
+        {
+          "title": "IFG — Resultado dos pedidos de isenção da taxa de inscrição",
+          "publication_date": "28 de dezembro de 2026",
+          "checked_at": "2026-12-30T08:10:00-03:00",
+          "supports": "Confirma a publicação do resultado dos pedidos de isenção em 28/12/2026; documento não apresenta classificação do processo nem resultado final."
+        },
+        {
+          "title": "IFG Câmpus Formosa — notícia sobre contratação de cinco professores substitutos",
+          "publication_date": "18 de dezembro de 2026; atualização em 22 de dezembro de 2026",
+          "checked_at": "2026-12-30T08:10:00-03:00",
+          "supports": "Resumo institucional das vagas, procedimento seletivo, taxa e calendário; consultado em conjunto com o edital e a retificação oficiais."
+        }
+      ],
+      "duplicate_keys": [
+        "IFG Câmpus Formosa Edital 26/2026 professor substituto temporário",
+        "cinco vagas IFG Formosa Engenharia Civil Artes Visuais Pedagogia Computação Matemática",
+        "inscrição IFG Formosa até 1º de fevereiro de 2027",
+        "resultado de isenção IFG Formosa 28 de dezembro de 2026"
+      ],
+      "editorial_note": "Resumo original da Dica Clara, distinto de artigo do Pense Concurso. O catálogo do site também contém um artigo anterior sobre outro edital do IFG, com 63 vagas docentes; aquela seleção é diferente do Edital 26/2026 para cinco professores temporários do Câmpus Formosa. O histórico publicacoes.json não tinha registro desta seleção antes desta rodada. Edital publicado em 18/12/2026, não nesta data de rodada; novidade de etapa confirmada: resultado dos pedidos de isenção publicado em 28/12, sem confundi-lo com classificação ou resultado final. As datas futuras são previstas e devem ser confirmadas na página oficial e com a banca.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Página e documentos oficiais consultados em 30/12/2026. A página lista o resultado dos pedidos de isenção publicado em 28/12; o edital é de 18/12 e a retificação nº 1, de 21/12, altera a reserva no quadro de vagas. O resultado de isenção não é classificação nem resultado final.",
+        "url": "https://dicaclara.com.br/ifg-formosa-professor-substituto-edital-26-2026.html",
+        "reference_urls": [
+          "https://selecao.ifg.edu.br/intranet/publico/selecao/site/selecao2.php?codigo=3016&situacao=A&tipo=substituto",
+          "https://selecao.ifg.edu.br/downloads/cod3016/edital_26_2026_3016.pdf",
+          "https://selecao.ifg.edu.br/downloads/cod3016/retificacao_1_edital_26_2026_3016.pdf",
+          "https://selecao.ifg.edu.br/downloads/cod3016/resultado_isencao_taxa_3016.pdf",
+          "https://www.ifg.edu.br/editais-pesquisa-e-pos-graduacao/158-ifg/campus/formosa/noticias-campus-formosa/49105-campus-formosa-abre-selecao-para-contratacao-de-cinco-professores-substitutos"
+        ]
+      }
+    },
     {
       "id": "portugues-fazer-tempo-decorrido-dica-clara-2026-12-29-19h",
       "topic": "Concordância do verbo fazer ao indicar tempo decorrido: faz dois anos e vai fazer três meses ficam no singular; contraste com fazer como verbo de ação em as crianças fazem desenhos",
