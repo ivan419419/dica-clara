@@ -2,6 +2,67 @@
   "updated_at": "2026-12-30",
   "items": [
     {
+      "id": "portugues-descricao-discricao-dica-clara-2026-12-30",
+      "topic": "Diferença entre descrição, com e, como exposição ou detalhamento relacionado a descrever, e discrição, com i, como reserva, prudência e qualidade de discreto; exemplos próprios de avisos e cotidiano, com exercício respondido",
+      "title": "Descrição ou discrição? Uma letra muda o sentido — Dica Clara",
+      "published_or_updated_on": "2026-12-30",
+      "url": "https://dicaclara.com.br/descricao-ou-discricao-dica-clara.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/descricaodiscricao/2882",
+        "https://www.dicio.com.br/descricao-ou-discricao/"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — “Descrição/discrição”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-30T19:03:00-03:00",
+          "supports": "Distinção lexical entre descrição, ligada a descrever e ao detalhamento, e discrição, ligada a reserva e prudência."
+        },
+        {
+          "title": "Dicio — “Descrição ou discrição”",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-30T19:03:00-03:00",
+          "supports": "Significados e grafia das formas descrição e discrição."
+        }
+      ],
+      "duplicate_keys": [
+        "descrição com e detalhamento ou exposição de características",
+        "descrição relacionada ao verbo descrever",
+        "discrição com i reserva prudência qualidade de discreto",
+        "descrição ou discrição em avisos e cotidiano",
+        "descrição do objeto encontrado",
+        "agir com discrição no atendimento"
+      ],
+      "editorial_note": "Artigo original em português do Brasil, com exemplos próprios de aviso de objeto perdido, portaria e atendimento; diferencia detalhamento de reserva sem trocar os sentidos e inclui exercício respondido. Tema não encontrado no catálogo consultado. A matéria da rodada das 08h foi Ano-Novo e não é repetida.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável: esta rodada é quarta-feira às 19h. Não foi feita checagem de oportunidades; ela não integra esta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR; página exibiu Brasil)",
+        "period": "Últimas 24 horas",
+        "sort": "Por relevância",
+        "page_last_updated_visible": "2026-12-30 19:03 BRT",
+        "page_checked_at": "2026-12-30T19:03:00-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "goleiro do santos",
+          "manchester united x sunderland",
+          "aston villa x liverpool",
+          "ano-novo",
+          "receita federal",
+          "defesa civil"
+        ],
+        "page_snapshot_summary": "Conforme consulta informada para Brasil, últimas 24 horas, por relevância, às 19:03 BRT de 30/12/2026, foram revisados os termos goleiro do santos, manchester united x sunderland, aston villa x liverpool, ano-novo, receita federal e defesa civil. Trends indica assuntos em alta na janela consultada; não confirma fatos sobre o conteúdo desta matéria.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A pauta de descrição/discrição foi escolhida de modo independente e não tem ligação espontânea com os termos revisados. “Ano-novo” também aparece na lista, mas já foi a dica das 08h e não deve ser repetido nem forçado como associação. As tendências não foram usadas para validar fatos nem para definir esta pauta."
+      }
+    },
+    {
       "id": "portugues-ano-novo-grafia-dica-clara-2026-12-30-08h",
       "topic": "Diferenças de sentido e grafia entre Ano-Novo (nome da celebração), ano-novo (ano entrante ou 1º de janeiro) e ano novo (substantivo + adjetivo), com exemplos cotidianos e exercício resolvido",
       "title": "Ano-Novo, ano-novo ou ano novo? O contexto dá a pista — Dica Clara",
