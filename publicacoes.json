@@ -2,6 +2,77 @@
   "updated_at": "2026-12-31",
   "items": [
     {
+      "id": "portugues-intervir-interveio-dica-clara-2026-12-31-19h",
+      "topic": "Conjugação de intervir no pretérito perfeito: vim/intervim, veio/interveio e vieram/intervieram; distinção de entrever.",
+      "title": "Interveio ou interviu? A forma certa vem de vir — Dica Clara",
+      "published_or_updated_on": "2026-12-31",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/interveio-nao-interviu-dica-clara.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/intervir-e-entrever/1097",
+        "https://www.conjugacao.com.br/verbo-intervir/"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — “Intervir e entrever” (ISCTE)",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2026-12-31T19:06:39-03:00",
+          "supports": "A resposta distingue intervir de entrever e confirma “interveio”, não “interviu”, para o pretérito perfeito de intervir; explica que o verbo é formado com vir."
+        },
+        {
+          "title": "Conjugação.com.br — Verbo intervir",
+          "publication_date": "conteúdo revisto em junho de 2017",
+          "checked_at": "2026-12-31T19:06:36-03:00",
+          "supports": "A tabela apresenta eu intervim, ele interveio e eles intervieram no pretérito perfeito do indicativo."
+        }
+      ],
+      "duplicate_keys": [
+        "intervir no pretérito perfeito: interveio, não interviu",
+        "intervir segue o modelo de vir: vim/intervim; veio/interveio; vieram/intervieram",
+        "entreviu pertence a entrever, não a intervir"
+      ],
+      "editorial_note": "Artigo original em português brasileiro, adaptado para Dica Clara: explicação cotidiana com voz da Sofia, macete simples e exercício comentado. O histórico completo do log foi conferido e não continha publicação sobre intervir. A pauta veio do plano editorial, sem vínculo forçado com tendências; exemplos e exercício foram redigidos para esta publicação.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável: quinta-feira. A checagem de novidade oficial de concurso, processo seletivo ou emprego em Goiás ocorre às segundas, quartas e sextas-feiras às 08h; não foi realizada nesta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; interface mostrou Brazil)",
+        "period": "Past 24 hours (últimas 24 horas)",
+        "page_last_updated_visible": "2026-12-08 09:18 (horário local da interface)",
+        "page_checked_at": "2026-12-31T19:05:37-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [],
+        "page_snapshot_summary": "A página mostrava Brasil, Past 24 hours e ordenação por relevância, mas o rótulo visível de atualização era 8 de dezembro de 2026 às 09:18, portanto os termos da página não foram tratados como tendências atuais.",
+        "rss_checked_at": "2026-12-31T19:07:29-03:00",
+        "rss_latest_pubdate": "Thu, 31 Dec 2026 13:50:00 -0800 (2026-12-31 18:50 BRT)",
+        "rss_fresh_within_24h": true,
+        "rss_terms_reviewed": [
+          "previsão do tempo praia grande",
+          "escassez",
+          "mercado",
+          "titanic",
+          "rio de janeiro",
+          "paulo henrique ganso",
+          "lito sousa",
+          "gui negão",
+          "dulcinéia novaes",
+          "yeferson soteldo"
+        ],
+        "rss_used_as_fallback": true,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "O RSS mais recente estava atualizado dentro das últimas 24 horas, mas os termos atuais verificados não tinham ligação natural com uma dica sobre conjugação de intervir. Nenhum termo foi usado; a pauta veio do planejamento editorial.",
+        "rss_use_note": "RSS usado como alternativa à página desatualizada apenas para avaliar tendências atuais. Último item observado: 31/12/2026 às 18:50 BRT; nenhum termo foi associado artificialmente à pauta.",
+        "sort": "Relevância (Relevance)"
+      }
+    },
+    {
       "id": "portugues-qualquer-quaisquer-dica-clara-2026-12-31-08h",
       "topic": "Uso de qualquer e quaisquer: a forma plural quaisquer acompanha substantivo plural; em qualquer um dos recados, qualquer concorda com um no singular. Exemplos próprios de avisos, dúvidas e recepção, com exercício comentado.",
       "title": "Qualquer ou quaisquer? O plural que muda a frase — Dica Clara",
