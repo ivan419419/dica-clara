@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "items": [
+    {
+      "id": "portugues-qualquer-quaisquer-dica-clara-2026-12-31-08h",
+      "topic": "Uso de qualquer e quaisquer: a forma plural quaisquer acompanha substantivo plural; em qualquer um dos recados, qualquer concorda com um no singular. Exemplos próprios de avisos, dúvidas e recepção, com exercício comentado.",
+      "title": "Qualquer ou quaisquer? O plural que muda a frase — Dica Clara",
+      "published_or_updated_on": "2026-12-31",
+      "url": "https://dicaclara.com.br/qualquer-ou-quaisquer-dica-clara.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/qualquerquaisquer/3050",
+        "https://www.dicio.com.br/plural-de-qualquer-cidadao/"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — “Qualquer/quaisquer”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2026-12-31T08:06:58-03:00",
+          "supports": "“Qualquer um dos três equipamentos” está correto porque qualquer concorda com um; se forem dois, usa-se quaisquer. A página exemplifica quaisquer pessoas e quaisquer dois elementos."
+        },
+        {
+          "title": "Dicio — “Plural de qualquer cidadão”",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-31T08:07:01-03:00",
+          "supports": "O plural de qualquer cidadão é quaisquer cidadãos: qualquer passa a quaisquer e o substantivo também vai para o plural."
+        }
+      ],
+      "duplicate_keys": [
+        "qualquer no singular e quaisquer no plural",
+        "quaisquer cidadãos",
+        "qualquer pessoa pode",
+        "quaisquer dúvidas podem",
+        "qualquer um dos recados serve no singular",
+        "qualquer um dos três equipamentos concorda com um",
+        "qualqueres e quaisqueres formas incorretas",
+        "quaisquer cidadão concordância incorreta"
+      ],
+      "editorial_note": "Artigo próprio em português brasileiro, com voz da Sofia e utilidade pública em situações cotidianas de aviso e recepção; inclui o contraste entre qualquer pessoa pode e quaisquer dúvidas podem, a nuance de qualquer um dos recados serve e exercício com resposta comentada. Tema inédito no catálogo completo consultado. Pauta escolhida independentemente pelo planejamento editorial, sem associação a tendências. Não houve checagem de vaga nesta quinta-feira.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável: quinta-feira. Checagens de oportunidades são feitas somente às segundas, quartas e sextas-feiras às 08h; nenhuma checagem foi realizada nesta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; página exibiu Brasil)",
+        "period": "Past 24 hours (Últimas 24 horas)",
+        "sort": "Relevância",
+        "page_last_updated_visible": "Dec 8, 2026 9:18 AM (horário local indicado pela interface)",
+        "page_checked_at": "2026-12-31T08:05:40-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [],
+        "page_snapshot_summary": "A página exibia Brasil, Past 24 hours e ordenação por relevância, mas o rótulo de atualização visível era Dec 8, 2026 9:18 AM (horário local indicado pela interface), portanto estava desatualizada. O RSS também estava obsoleto: seu pubDate mais recente era de 09/12/2026 às 10:00 BRT. Ambos os feeds estão fora da janela de 24 horas; nenhum termo é tratado como atual, e nenhum termo foi revisado ou usado para escolher a pauta.",
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00 -0800",
+        "rss_latest_pubdate_brasilia": "2026-12-09T10:00:00-03:00",
+        "rss_checked_at": "2026-12-31T08:05:54-03:00",
+        "rss_fresh_within_24h": false,
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal e o RSS estavam desatualizados; o RSS não foi usado como fallback. A pauta foi escolhida independentemente pelo plano editorial, sem usar nem associar a ela termos mostrados em snapshot antigo."
+      }
+    },
     {
       "id": "portugues-descricao-discricao-dica-clara-2026-12-30",
       "topic": "Diferença entre descrição, com e, como exposição ou detalhamento relacionado a descrever, e discrição, com i, como reserva, prudência e qualidade de discreto; exemplos próprios de avisos e cotidiano, com exercício respondido",
