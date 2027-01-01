@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "items": [
+    {
+      "id": "oportunidade-luziania-merendeiro-edital-106-2026-dica-clara-2027-01-01-08h",
+      "topic": "Luziânia-GO — Edital 106/2026 para contratação temporária de Auxiliar em Educação (Merendeiro): 10 vagas imediatas, cadastro de reserva de 300, Ensino Fundamental completo, 30 horas e vencimento de R$ 2.100; inscrição gratuita de 4 a 6/1/2027; seleção por análise de títulos e experiência.",
+      "title": "Luziânia seleciona merendeiros temporários: 10 vagas e cadastro de reserva — Dica Clara",
+      "published_or_updated_on": "2027-01-01",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/luziania-merendeiro-edital-106-2026-dica-clara.html",
+      "source_urls": [
+        "https://educacao.luziania.go.gov.br/editais-nos-102-103-105-e-106-2026-processo-seletivo-simplificado-para-contratacao-temporaria-smel/",
+        "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-106-2026-AUXILIAR-EM-EDUCACAO.pdf",
+        "https://processoseletivo.educacao.luziania.go.gov.br/editais/10620260-0000-4000-8000-000000000106"
+      ],
+      "source_details": [
+        {
+          "title": "Secretaria Municipal de Educação de Luziânia — Edital nº 106/2026 (PDF oficial)",
+          "publication_date": "29 de dezembro de 2026, conforme Anexo II",
+          "checked_at": "2027-01-01T08:11:30-03:00",
+          "supports": "PDF oficial copiado localmente e conferido: 10 vagas imediatas e cadastro de reserva de 300; requisito de Ensino Fundamental completo; jornada de 30h e R$ 2.100; inscrição gratuita de 4 a 6/1; critérios do Anexo III (Ensino Médio 1 ponto; experiência como Merendeiro 1 ponto por ano, máximo 9) e nota de corte de 2 pontos; cronograma até homologação prevista em 16/1. A extração da página índice oficial não retornou texto, portanto os dados detalhados foram confirmados no PDF."
+        },
+        {
+          "title": "Portal oficial de Processos Seletivos Digitais da Secretaria Municipal de Educação de Luziânia",
+          "publication_date": "portal consultado em 1º de janeiro de 2027",
+          "checked_at": "2027-01-01T08:11:34-03:00",
+          "supports": "Lista o Edital 106/2026 para Auxiliar em Educação (Merendeiro) como aberto, indica inscrições de 4 a 6/1/2027 e fornece acesso ao formulário oficial de inscrição e acompanhamento."
+        }
+      ],
+      "duplicate_keys": [
+        "Edital 106/2026 de Luziânia para Auxiliar em Educação (Merendeiro)",
+        "10 vagas imediatas e cadastro de reserva de 300 para Merendeiro",
+        "inscrição gratuita de 4 a 6 de janeiro de 2027 no portal da SMEL"
+      ],
+      "editorial_note": "Resumo original da Dica Clara, com redação e título próprios, distinto da seleção de professores do Edital 101/2026: este edital é para Auxiliar em Educação (Merendeiro). Cadastro de reserva não foi somado às vagas imediatas. A pontuação, o requisito obrigatório e o cronograma foram conferidos no PDF oficial; a página de listagem oficial não forneceu texto extraível, e o portal de inscrição confirmou situação e prazo. O contrato é temporário. Conferir retificações e horários/documentos diretamente nos canais oficiais. A checagem desta semana já contabilizava duas oportunidades publicadas (UFG e IFG); esta é a terceira, dentro do limite semanal de três.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Checagem realizada em 1/1/2027: o PDF oficial do Edital 106/2026 foi conferido e o portal oficial confirmou a inscrição de 4 a 6/1/2027. Oportunidade distinta do Edital 101/2026 (professores) e terceira oportunidade publicada na semana, após UFG e IFG; limite semanal de três respeitado.",
+        "url": "https://dicaclara.com.br/luziania-merendeiro-edital-106-2026-dica-clara.html",
+        "reference_urls": [
+          "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-106-2026-AUXILIAR-EM-EDUCACAO.pdf",
+          "https://processoseletivo.educacao.luziania.go.gov.br/editais/10620260-0000-4000-8000-000000000106"
+        ]
+      }
+    },
+    {
+      "id": "portugues-dois-pontos-usos-dica-clara-2027-01-01-08h",
+      "topic": "Usos dos dois-pontos para anunciar enumeração, explicação ou esclarecimento, consequência e fala/citação direta, com exemplos hipotéticos cotidianos",
+      "title": "Dois-pontos: quatro pistas para entender o que vem depois — Dica Clara",
+      "published_or_updated_on": "2027-01-01",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/dois-pontos-quatro-usos-dica-clara.html",
+      "source_urls": [
+        "https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf",
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/maiuscula"
+      ],
+      "source_details": [
+        {
+          "title": "Presidência da República — Manual de Redação da Presidência da República, 3ª edição, seção 11.9.3, p. 80",
+          "publication_date": "2018",
+          "checked_at": "2027-01-01T08:17:30-03:00",
+          "supports": "Referência oficial sobre os dois-pontos; o artigo apresenta, entre outros usos, enumeração, explicação/esclarecimento, consequência e introdução de fala ou citação direta."
+        },
+        {
+          "title": "Senado Federal — Manual de Comunicação: Maiúscula",
+          "publication_date": "não indicada no verbete consultado",
+          "checked_at": "2027-01-01T08:17:22-03:00",
+          "supports": "O verbete orienta inicial maiúscula em citação que vem depois de dois-pontos."
+        }
+      ],
+      "duplicate_keys": [
+        "dois-pontos para anunciar enumeração",
+        "dois-pontos para explicação ou esclarecimento",
+        "dois-pontos para consequência ou resultado",
+        "dois-pontos antes de fala ou citação direta",
+        "uso dos dois-pontos em frases cotidianas"
+      ],
+      "editorial_note": "Dica original da Dica Clara, com exemplos hipotéticos de passeio, lembrete, chuva e biblioteca. O catálogo completo de matérias e o histórico Git local foram pesquisados e não apresentaram publicação anterior sobre dois-pontos; a pauta é diferente do artigo de 14/12 sobre ponto e vírgula. O texto apresenta esses usos como possibilidades, sem afirmar que a vírgula jamais ocorre antes dos dois-pontos ou limitar a pontuação a eles.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Nesta rodada também foi publicada a oportunidade do Edital 106/2026 de Luziânia. Foi a terceira oportunidade publicada nesta semana, após UFG e IFG, respeitando o limite semanal de três.",
+        "url": "https://dicaclara.com.br/luziania-merendeiro-edital-106-2026-dica-clara.html",
+        "reference_urls": [
+          "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-106-2026-AUXILIAR-EM-EDUCACAO.pdf",
+          "https://processoseletivo.educacao.luziania.go.gov.br/editais/10620260-0000-4000-8000-000000000106"
+        ]
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Últimas 24 horas",
+        "sort": "Relevância",
+        "page_last_updated_visible": "2026-12-08 09:18 (horário local exibido pela interface; desatualizado)",
+        "page_checked_at": "2027-01-01T08:04:44-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_snapshot_summary": "Painel de tendências do Brasil, janela de 24 horas e ordenação por relevância. O horário visível de atualização era 8/12/2026 às 09:18 e, portanto, o painel estava desatualizado; seus termos não foram tratados como tendências atuais.",
+        "rss_checked_at": "2027-01-01T08:05:00-03:00",
+        "rss_latest_pubdate": "2027-01-01 07:40 BRT (horário do item mais recente, não da consulta)",
+        "rss_fresh_within_24h": true,
+        "rss_used_as_fallback": true,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "O painel principal estava desatualizado. O RSS brasileiro foi consultado com cache-busting às 08:05 BRT e tinha item mais recente às 07:40 BRT; esse horário corresponde ao item, não à consulta. Nenhum termo apresentou afinidade natural com a pauta dos dois-pontos, que seguiu o planejamento editorial sem associação forçada.",
+        "rss_use_note": "RSS atualizado usado como alternativa ao painel desatualizado; não houve afinidade natural com o tema e nenhuma tendência foi usada."
+      }
+    },
     {
       "id": "portugues-intervir-interveio-dica-clara-2026-12-31-19h",
       "topic": "Conjugação de intervir no pretérito perfeito: vim/intervim, veio/interveio e vieram/intervieram; distinção de entrever.",
