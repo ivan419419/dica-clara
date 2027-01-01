@@ -2,6 +2,77 @@
   "updated_at": "2027-01-01",
   "items": [
     {
+      "id": "portugues-tem-ou-tem-dica-clara-2027-01-01-19h",
+      "topic": "Distinção entre tem, 3ª pessoa do singular do presente do indicativo do verbo ter, e têm, 3ª pessoa do plural; identificação do sujeito como pista, com exemplos cotidianos e formas derivadas mantém/mantêm e contém/contêm.",
+      "title": "Tem ou têm? Uma letra no acento acompanha o sujeito — Dica Clara",
+      "published_or_updated_on": "2027-01-01",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/tem-ou-tem-dica-clara.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/tem-tem.htm",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/tem-e-vem/3803",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/contem-outra-vez/14771"
+      ],
+      "source_details": [
+        {
+          "title": "Brasil Escola — “Tem ou têm?”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2027-01-01T19:03:00-03:00",
+          "supports": "Tem é a forma da 3ª pessoa do singular do presente do indicativo e têm é a forma plural; o circunflexo também distingue formas como mantém/mantêm e contém/contêm."
+        },
+        {
+          "title": "Ciberdúvidas/ISCTE — “Tem e vêm”",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2027-01-01T19:03:00-03:00",
+          "supports": "Confirma tem/vem no singular e têm/vêm no plural."
+        },
+        {
+          "title": "Ciberdúvidas/ISCTE — “Contém outra vez”",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2027-01-01T19:03:00-03:00",
+          "supports": "Explica o circunflexo em têm e registra que a distinção também é válida no português do Brasil."
+        }
+      ],
+      "duplicate_keys": [
+        "tem no singular e têm no plural do verbo ter",
+        "circunflexo diferencia têm de tem",
+        "sujeito singular pede tem e sujeito plural pede têm",
+        "formas mantém/mantêm e contém/contêm acompanham o sujeito"
+      ],
+      "editorial_note": "Dica original da Dica Clara, com voz cotidiana da Sofia, exemplos de vizinhança e escola e teste respondido; título e abordagem próprios, distintos do Pense Concurso. Busca no histórico editorial e nos arquivos HTML não encontrou publicação anterior sobre essa distinção. A dica das 08h de hoje, sobre dois-pontos, não se repete. A pauta segue o planejamento editorial sem vínculo artificial com tendências.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável nesta rodada de sexta-feira às 19h. A checagem de oportunidades em Goiás ocorre às segundas, quartas e sextas-feiras às 08h; não foi realizada nesta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Últimas 24 horas",
+        "sort_order": "Relevância",
+        "page_last_updated_visible": "2026-12-08 09:18 (data visível obsoleta)",
+        "page_checked_at": "2027-01-01T19:03:00-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [],
+        "page_snapshot_summary": "Painel do Brasil, período de 24 horas e ordenação por relevância; o horário visível de atualização era 08/12/2026 às 09:18, portanto os termos da página foram considerados obsoletos.",
+        "rss_checked_at": "2027-01-01T19:03:00-03:00",
+        "rss_latest_item_published_at": "2027-01-01T18:40:00-03:00",
+        "rss_latest_item_time_note": "O item mais recente estava marcado às 13:40 -0800, equivalente a 18:40 BRT; esse é o horário do item, não da consulta. O RSS foi consultado às 19:03 BRT com cache-busting.",
+        "rss_fresh_within_24h": true,
+        "rss_used_as_fallback": true,
+        "rss_snapshot_summary": "O RSS brasileiro atualizado foi usado como alternativa ao painel desatualizado para avaliar a janela atual; os termos observados não tinham afinidade natural com a pauta gramatical.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava desatualizada; o RSS foi consultado com cache-busting e seu item mais recente, publicado às 18:40 BRT, estava dentro das últimas 24 horas. Os termos atuais observados não tinham relação natural com tem/têm; nenhum termo foi associado à dica, escolhida pelo planejamento editorial."
+      },
+      "related_publication_urls": [
+        "https://ivan419419.github.io/Pense_concurso/tem-ou-tem-concursos.html"
+      ]
+    },
+    {
       "id": "oportunidade-luziania-merendeiro-edital-106-2026-dica-clara-2027-01-01-08h",
       "topic": "Luziânia-GO — Edital 106/2026 para contratação temporária de Auxiliar em Educação (Merendeiro): 10 vagas imediatas, cadastro de reserva de 300, Ensino Fundamental completo, 30 horas e vencimento de R$ 2.100; inscrição gratuita de 4 a 6/1/2027; seleção por análise de títulos e experiência.",
       "title": "Luziânia seleciona merendeiros temporários: 10 vagas e cadastro de reserva — Dica Clara",
