@@ -1,6 +1,80 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "items": [
+    {
+      "id": "portugues-perda-ou-perca-dica-clara-2027-01-02-08h",
+      "topic": "Distinção entre perda, substantivo feminino que nomeia dano, prejuízo ou ausência, e perca, forma verbal do verbo perder no presente do subjuntivo ou no imperativo; identificação pela função na frase.",
+      "title": "Perda ou perca? A frase dá a pista — Dica Clara",
+      "published_or_updated_on": "2027-01-02",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://dicaclara.com.br/perda-ou-perca-dica-clara.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/perca-ou-perda.htm",
+        "https://mundoeducacao.uol.com.br/gramatica/perca-ou-perda-qual-usar.htm"
+      ],
+      "source_details": [
+        {
+          "title": "Brasil Escola — “Perca ou perda: qual a diferença?”",
+          "publication_date": "2027, conforme referência bibliográfica na página",
+          "checked_at": "2027-01-02T08:04:38-03:00",
+          "supports": "Perda é substantivo que indica dano, prejuízo ou ausência; perca é forma do verbo perder, incluindo usos no presente do subjuntivo e no imperativo."
+        },
+        {
+          "title": "Mundo Educação — “Perda ou perca?”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2027-01-02T08:04:38-03:00",
+          "supports": "Confirma perda como substantivo e perca como forma verbal do verbo perder; fornece exemplos no subjuntivo e no imperativo."
+        }
+      ],
+      "duplicate_keys": [
+        "perda como substantivo: prejuízo, dano ou ausência",
+        "perca como forma verbal de perder no subjuntivo ou imperativo",
+        "distinção entre perda e perca pela função da palavra na frase"
+      ],
+      "editorial_note": "Dica original da Dica Clara, com a voz cotidiana da Sofia, exemplo do comprovante de inscrição e teste respondido. Busca por ocorrência lexical e pela pauta nos arquivos HTML e publicacoes.json do site não encontrou publicação anterior sobre perda/perca. Título, introdução e exemplos próprios, distintos do artigo do Pense Concurso.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável: sábado. A checagem de oportunidades em Goiás ocorre às segundas, quartas e sextas-feiras na rodada das 08h."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Últimas 24 horas",
+        "sort_order": "Relevância",
+        "page_last_updated_visible": "2026-12-08 09:18 (data exibida obsoleta)",
+        "page_checked_at": "2027-01-02T08:04:00-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [
+          "imposto sobre a propriedade de veículos automotores / IPVA 2027",
+          "2027",
+          "Cláudia Abreu",
+          "Pelicans x Warriors",
+          "Luciana Feres Coca Cola",
+          "Itália sub-17 x Brasil sub-17",
+          "programa de televisão",
+          "Fiuk",
+          "PlayStation Store",
+          "Nossa Senhora da Conceição"
+        ],
+        "page_snapshot_summary": "Painel configurado para Brasil, últimas 24 horas e ordenação por relevância; a data visível era 8/12/2026 às 09:18, portanto o painel foi considerado desatualizado e seus termos não foram tratados como atuais.",
+        "rss_checked_at": "2027-01-02T08:04:01-03:00",
+        "rss_latest_item_published_at": "2027-01-02T07:00:00-03:00",
+        "rss_latest_item_time_note": "O item mais recente, “reveillon pco”, estava marcado no RSS como 2/1/2027 às 02:00 -0800, equivalente a 07:00 BRT; esse é o horário do item, não da consulta. Feed consultado às 08:04 BRT com cache-busting.",
+        "rss_fresh_within_24h": true,
+        "rss_used_as_fallback": true,
+        "rss_snapshot_summary": "Termos recentes revisados: “reveillon pco”, “carteira de motorista”, “estadao”, “nuno moreira”, “copasa”, “júnior santos”, “previsão do tempo hoje”, “previsão do tempo são paulo”, “previsão do tempo praia grande” e “fórmula 1”. Nenhum tinha ligação natural com a pauta gramatical.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava desatualizada; o RSS foi consultado com cache-busting e seu item mais recente, publicado às 07:00 BRT, estava dentro das últimas 24 horas. Os termos atuais observados não tinham afinidade natural com perda/perca, então a pauta veio do planejamento editorial, sem associação artificial."
+      },
+      "related_publication_urls": [
+        "https://ivan419419.github.io/Pense_concurso/perda-ou-perca-concursos.html"
+      ]
+    },
     {
       "id": "portugues-tem-ou-tem-dica-clara-2027-01-01-19h",
       "topic": "Distinção entre tem, 3ª pessoa do singular do presente do indicativo do verbo ter, e têm, 3ª pessoa do plural; identificação do sujeito como pista, com exemplos cotidianos e formas derivadas mantém/mantêm e contém/contêm.",
